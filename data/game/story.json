@@ -1,0 +1,61 @@
+{
+  "contentStatus": "PHASE 08A APPROVED INVESTIGATION ROUTES",
+  "source": "Witness.docx PHASE 01–05 & PHASE 08A Route Matrix",
+  "casePremise": "At Blackwood University’s Neuroscience Research Center, Dr. Elias Voss is found dead and PROJECT ECHO’s master data drive is missing. Research assistant Noah Reed is found at the scene and becomes the primary suspect.",
+  "principle": "Players unlock case-file chapters through flexible investigation routes. Optional background records may be skipped if core factual chains are established.",
+  "acts": [
+    {
+      "id": "act-1",
+      "title": "ACT I — THE ARREST",
+      "unlockEvidence": [],
+      "unlockAnyGroups": [],
+      "summary": "The first file centers on Noah’s fear, his claim that he tried to stop a confrontation, and the blood on his clothing. The first interview does not establish the full sequence. Treat the initial account as a lead to test, not as a finding.",
+      "question": "Which parts of Noah’s account are independently supported?"
+    },
+    {
+      "id": "act-2",
+      "title": "ACT II — THE DEAD MAN’S SECRET",
+      "unlockEvidence": ["DOC-001"],
+      "unlockAnyGroups": [["HID-002", "DOC-002"]],
+      "summary": "The records describe serious PROJECT ECHO data problems, conflict over the coming report, and an original handwritten ledger retained by Voss. Claire knew some discrepancies existed and kept an unauthorized comparison copy; her concealment does not establish that she killed Voss.",
+      "question": "Who stood to lose if the data problem became public, and what can each record actually prove?"
+    },
+    {
+      "id": "act-3",
+      "title": "ACT III — THE BROKEN TESTIMONY",
+      "unlockEvidence": ["TES-001"],
+      "unlockAnyGroups": [["TES-002", "TES-004", "DIG-001"]],
+      "summary": "The interview records and timeline put the accounts beside the records. Claire withheld her archive-room activity to protect herself. Carter’s early time references require calibration. Evelyn’s assessment is limited to its stated scope and cannot identify a killer.",
+      "question": "Which discrepancies are lies, which are omissions, and which remain unverified?"
+    },
+    {
+      "id": "act-4",
+      "title": "ACT IV — THE INVISIBLE HAND",
+      "unlockEvidence": ["AUD-001", "AUD-002", "DIG-006", "FOR-004"],
+      "unlockAnyGroups": [["DIG-001", "DIG-002"]],
+      "summary": "The submitted clip must be compared with the separately catalogued notified project recording and the export record. The clip’s edit can redirect attention, but audio alone is never a substitute for homicide evidence. Camera, access, and call-point times must be calibrated independently.",
+      "question": "What does the clip establish, and how do the access, call-point, and camera records align?"
+    },
+    {
+      "id": "act-5",
+      "title": "ACT V — THE FINAL RECKONING",
+      "unlockEvidence": ["FOR-001", "PHY-001", "DIG-004", "HID-001", "DIG-005", "DOC-001"],
+      "unlockAnyGroups": [["HID-002", "TES-002"]],
+      "summary": "The case’s final theory is cumulative and circumstantial. Noah killed Voss after learning Voss intended to place the ECHO data failures chiefly on him. He removed and hid the master drive, then returned and staged the discovery.",
+      "question": "Can the full sequence be supported without treating any single record, witness, or psychological assessment as proof by itself?"
+    }
+  ],
+  "finalReveal": {
+    "unlockEvidence": ["FOR-001", "PHY-001", "FOR-002", "DIG-001", "DIG-004", "HID-001", "DIG-005", "DOC-001", "HID-002"],
+    "status": "CASE RECONSTRUCTION — CUMULATIVE CIRCUMSTANTIAL CONCLUSION",
+    "facts": [
+      "Noah Reed is the only killer in the case reconstruction.",
+      "The motive is that Voss planned to make Noah chiefly responsible for the PROJECT ECHO data changes.",
+      "The calibrated chronology places the fatal blow at 22:02 EDT, drive ejection at 22:06, concealment at 22:09, departure at 22:11, return at 22:14, staged discovery at 22:16, and the call at 22:18.",
+      "Noah removed the master drive, hid it inside a discarded recording-device housing, returned to the lab, retrieved the notebook, staged the discovery, and called for help.",
+      "The edited audio was used to steer attention. It is not, by itself, proof of the killing.",
+      "Claire’s hidden copy and omitted archive-room activity protect her from professional and procedural consequences; they do not make her the killer.",
+      "Evelyn’s assessment describes a limited evaluation and cannot prove guilt, innocence, or the crime."
+    ]
+  }
+}

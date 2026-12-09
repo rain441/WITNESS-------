@@ -1,0 +1,241 @@
+@media (max-width: 1150px) {
+  .game-frame {
+    grid-template-columns: 180px minmax(0, 1fr);
+  }
+
+  .case-rail {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--line);
+    border-left: 0;
+  }
+
+  .case-rail-inner {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .content-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 0.7fr);
+  }
+}
+
+@media (max-width: 760px) {
+  body {
+    font-size: 16px;
+  }
+
+  .masthead {
+    height: auto;
+    min-height: 60px;
+    padding: 8px 15px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .masthead-meta {
+    gap: 9px;
+    font-size: 0.8rem;
+    flex-wrap: wrap;
+  }
+
+  .game-frame {
+    display: flex;
+    flex-direction: column;
+    min-height: unset;
+  }
+
+  .location-rail {
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 13px;
+  }
+
+  .location-list {
+    display: flex;
+    overflow: auto;
+    gap: 5px;
+    margin: 9px 0 0;
+  }
+
+  .location-list li {
+    flex: 0 0 auto;
+  }
+
+  .location-list button {
+    width: auto;
+    white-space: nowrap;
+  }
+
+  .location-list .nav-button {
+    padding: 9px 11px;
+  }
+
+  .stage {
+    padding: 18px 15px 30px;
+  }
+
+  .case-rail {
+    padding: 15px;
+  }
+
+  .case-rail-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .bottom-nav {
+    position: static;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 0 4px;
+  }
+
+  .bottom-nav button {
+    min-height: 48px;
+    flex: 0 0 auto;
+    padding: 0 11px;
+  }
+
+  .menu-screen {
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    background-attachment: scroll;
+  }
+
+  .menu-copy {
+    padding: 20vh 8vw 7vh;
+  }
+
+  .menu-panel {
+    padding: 24px 8vw;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .menu-actions {
+    margin-top: 20px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cinematic-copy {
+    padding: 12vh 8vw;
+  }
+
+  .content-grid,
+  .board-grid,
+  .two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .evidence-detail {
+    position: static;
+  }
+
+  .timeline-event {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .scroll-list {
+    max-height: none;
+  }
+
+  .screen-heading {
+    display: block;
+  }
+
+  .field-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .scene-stage {
+    min-height: 330px;
+  }
+
+  .scene-caption {
+    left: 20px;
+    right: 20px;
+    bottom: 25px;
+  }
+
+  .masthead .brand-title {
+    font-size: 0.8rem;
+  }
+
+  .record-row {
+    display: block;
+  }
+
+  .record-row > .status-label {
+    margin-top: 7px;
+  }
+
+  .toggle-row {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .guide-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-module {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .guide-module .button {
+    grid-column: 1;
+  }
+
+  .tutorial-note {
+    padding: 16px 13px;
+  }
+
+  .tutorial-actions {
+    gap: 6px;
+  }
+
+  .practice-record {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .practice-relations {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .practice-relations label {
+    font-size: 0.72rem;
+  }
+
+  .tutorial-target {
+    outline-offset: 2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-actions,
+  .practice-relations {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-height: 520px) {
+  .bottom-nav {
+    position: static;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html,
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

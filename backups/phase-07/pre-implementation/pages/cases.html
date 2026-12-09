@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100f">
+    <meta name="description" content="浏览 Witness 案件档案。">
+    <title>案件档案 — Witness</title>
+    <link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../styles/main.css">
+    <script src="../scripts/main.js" defer></script>
+    <script src="../data/cases.js" defer></script>
+    <script src="../scripts/cases.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header">
+      <a class="brand" href="../index.html" aria-label="Witness 首页">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-name">WITNESS<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="nav-link is-current" href="cases.html" aria-current="page">案件档案</a>
+        <a class="nav-link" href="guide.html">调查手册</a>
+        <a class="nav-link nav-link--quiet" href="../index.html#about">关于 Witness</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="page-main">
+      <section class="page-heading" aria-labelledby="page-title">
+        <div class="section-label"><span>档案室</span><span class="section-rule"></span><span>案件索引</span></div>
+        <p class="eyebrow">CITY POLICE DEPARTMENT · COLD CASE UNIT</p>
+        <h1 id="page-title">案件<span class="accent">档案</span></h1>
+        <p class="page-lede">每份档案都藏着一个尚未回答的问题。挑选案件，开始追查真相。</p>
+      </section>
+      <section class="case-list" aria-label="案件列表">
+        <div class="case-list-heading"><span>编号 / 案件名称</span><span>状态</span></div>
+        <div id="case-list-content" class="case-list-content">
+          <p class="loading-note">正在调取档案……</p>
+        </div>
+      </section>
+      <a class="back-link" href="../index.html"><span aria-hidden="true">←</span> 返回首页</a>
+    </main>
+    <footer class="site-footer">
+      <a class="footer-brand" href="../index.html">WITNESS<span class="brand-period">.</span></a>
+      <span>档案状态可能随调查进展更新</span>
+      <span>© <span data-current-year></span> Witness</span>
+    </footer>
+  </body>
+</html>

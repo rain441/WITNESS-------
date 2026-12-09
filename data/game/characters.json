@@ -1,0 +1,152 @@
+[
+  {
+    "id": "noah",
+    "name": "Noah Reed",
+    "age": 26,
+    "role": "Research assistant; primary suspect",
+    "status": "APPROVED CHARACTER BASIS",
+    "interviewAllowed": true,
+    "topics": [
+      "The night at North Annex",
+      "The time you left",
+      "PROJECT ECHO",
+      "The submitted audio clip",
+      "The recovered drive"
+    ],
+    "profile": {
+      "nationality": "American",
+      "education": "B.A. in Neuroscience, Blackwood University; doctoral training unfinished.",
+      "familyBackground": "Working-class background. Further family details are not stated in the approved source.",
+      "socialBackground": "Working class",
+      "personality": "Quiet, polite, guarded with strangers; visibly under pressure.",
+      "publicIdentity": "A young research assistant who says he was frightened and cannot fully recall the confrontation.",
+      "trueIdentity": "A participant in the PROJECT ECHO data changes and the sole killer in the approved story design.",
+      "publicMotive": "Says he tried to stop a confrontation with Voss.",
+      "realMotive": "Voss planned to place primary responsibility for the ECHO data failures on Noah; Noah killed him to prevent that outcome.",
+      "hiddenSecret": "He helped alter project data, edited a meeting clip to direct attention, killed Voss, removed and hid the master drive, then returned and staged discovery.",
+      "knowledgeBoundaries": "Knows the submitted clip is edited. Does not know where Voss hid the ledger or its full contents. No approved source establishes a dissociative disorder.",
+      "fear": "Being fixed as solely responsible for the data failures and losing control of the account of the night.",
+      "whyLie": "To protect himself from exposure and guide investigators toward a less complete account.",
+      "truthChangeTrigger": "Authenticated independent records that place his account beside access, audio, and drive events.",
+      "sourceStatus": "SOURCE-DERIVED PROFILE; unsupported biography fields remain unstated."
+    }
+  },
+  {
+    "id": "claire",
+    "name": "Claire Bennett",
+    "age": 31,
+    "role": "Senior neuroscience researcher",
+    "status": "APPROVED CHARACTER BASIS",
+    "interviewAllowed": true,
+    "topics": [
+      "The archive room",
+      "The ECHO data discrepancies",
+      "Her copy of project records",
+      "Voss's proposed report"
+    ],
+    "profile": {
+      "nationality": "American",
+      "education": "B.A. in Cognitive Science; graduate training in Neuroscience.",
+      "familyBackground": "Middle-class background; further family details are not stated.",
+      "socialBackground": "Middle class",
+      "personality": "Rational, capable, controlled, distrustful of a premature police theory.",
+      "publicIdentity": "A senior researcher with a serious professional conflict with Voss.",
+      "trueIdentity": "A researcher who discovered some data problems and preserved an unauthorized comparison copy to protect herself.",
+      "publicMotive": "Professional dispute with Voss over research and credit.",
+      "realMotive": "Protect her career and limit her exposure to data and archive handling.",
+      "hiddenSecret": "Kept an unauthorized copy and withheld her archive-room activity. She did not know the complete ledger contents or location and did not know Noah would kill Voss.",
+      "knowledgeBoundaries": "Knows some discrepancies and that Voss kept an original ledger; does not know its location or full contents.",
+      "fear": "Professional and legal consequences from unauthorized record handling.",
+      "whyLie": "To avoid exposing her own procedural breach and career risk.",
+      "truthChangeTrigger": "A verified access record and a provenance review of her comparison copy.",
+      "sourceStatus": "SOURCE-DERIVED PROFILE; unsupported biography fields remain unstated."
+    }
+  },
+  {
+    "id": "carter",
+    "name": "Detective James Carter",
+    "age": 42,
+    "role": "Lead homicide detective",
+    "status": "APPROVED CHARACTER BASIS",
+    "interviewAllowed": true,
+    "topics": [
+      "Scene documentation",
+      "Evidence handling",
+      "Clock calibration",
+      "Interview procedure"
+    ],
+    "profile": {
+      "nationality": "American",
+      "education": "Police academy training and criminal-justice training.",
+      "familyBackground": "Not stated in the approved source.",
+      "socialBackground": "Working homicide detective; other social-status details are not stated.",
+      "personality": "Experienced, practical, evidence-focused, cautious about psychological conclusions.",
+      "publicIdentity": "Lead homicide detective responsible for the investigation.",
+      "trueIdentity": "An investigator working from incomplete early records; he did not witness the killing and has no deliberate lie established in the approved design.",
+      "publicMotive": "Identify the responsible person and preserve the case.",
+      "realMotive": "Build a supportable investigation while balancing limited records and procedure.",
+      "hiddenSecret": "No personal secret is established. Early time references require later calibration.",
+      "knowledgeBoundaries": "Does not know the killing from personal observation; source materials for calibration and chain of custody are incomplete.",
+      "fear": "A weak investigation that cannot be independently verified.",
+      "whyLie": "No deliberate lie is established; an incorrect early time reference is not automatically deception.",
+      "truthChangeTrigger": "Authenticated system records, a documented clock method, and signed evidence-handling records.",
+      "sourceStatus": "SOURCE-DERIVED PROFILE; unsupported biography fields remain unstated."
+    }
+  },
+  {
+    "id": "evelyn",
+    "name": "Dr. Evelyn Shaw",
+    "age": 46,
+    "role": "Forensic psychological evaluator",
+    "status": "APPROVED CHARACTER BASIS",
+    "interviewAllowed": true,
+    "topics": [
+      "The scope of the assessment",
+      "Earlier assessment records",
+      "Limits of behavioral interpretation"
+    ],
+    "profile": {
+      "nationality": "American",
+      "education": "Clinical doctorate; forensic-evaluation training.",
+      "familyBackground": "Not stated in the approved source.",
+      "socialBackground": "Professional forensic evaluator; other status details are not stated.",
+      "personality": "Rigorous, careful about scope, attentive to interview context and records.",
+      "publicIdentity": "A forensic psychological evaluator asked to assess Noah.",
+      "trueIdentity": "A professional who previously assessed Noah on a limited basis and noticed inconsistencies without enough information to explain them.",
+      "publicMotive": "Provide a scoped professional evaluation.",
+      "realMotive": "Keep conclusions within what her materials and methods support.",
+      "hiddenSecret": "Prior assessment materials contain discrepancies; she lacked enough information to resolve them at the time.",
+      "knowledgeBoundaries": "Does not know the ECHO data issue and cannot determine guilt or whether testimony is true.",
+      "fear": "Her assessment being treated as a substitute for objective crime evidence.",
+      "whyLie": "No deliberate lie is established; she withholds conclusions beyond her scope.",
+      "truthChangeTrigger": "Verified prior files and clear documentation of the current evaluation’s authorization and limits.",
+      "sourceStatus": "SOURCE-DERIVED PROFILE; unsupported biography fields remain unstated."
+    }
+  },
+  {
+    "id": "voss",
+    "name": "Dr. Elias Voss",
+    "age": 58,
+    "role": "Neuroscience research center director; deceased",
+    "status": "ARCHIVAL MATERIALS ONLY",
+    "interviewAllowed": false,
+    "topics": [],
+    "profile": {
+      "nationality": "American",
+      "education": "Ph.D. in Neuroscience; postdoctoral work in the northeastern United States.",
+      "familyBackground": "Affluent, educated family background; further family details are not stated.",
+      "socialBackground": "Affluent academic background",
+      "personality": "Prestigious, severe, controlling, protective of his reputation.",
+      "publicIdentity": "A celebrated research leader.",
+      "trueIdentity": "A researcher concealing serious ECHO problems and using assistants’ work to protect his standing.",
+      "publicMotive": "Protect the reputation and continuation of the project.",
+      "realMotive": "Preserve his academic position by shifting primary blame for the data failures to Noah.",
+      "hiddenSecret": "Kept an original handwritten ledger while intending to present a report that placed principal responsibility on Noah.",
+      "knowledgeBoundaries": "Did not know Noah would kill him.",
+      "fear": "Public exposure of the research failures and loss of standing.",
+      "whyLie": "To preserve his reputation and control the account of project responsibility.",
+      "truthChangeTrigger": "Authenticated drafts, original ledger entries, and corroboration of the project data history.",
+      "sourceStatus": "SOURCE-DERIVED PROFILE; unsupported biography fields remain unstated."
+    }
+  }
+]

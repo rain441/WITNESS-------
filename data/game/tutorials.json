@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "practiceLabel": "TUTORIAL EXAMPLE — NOT CASE EVIDENCE",
+  "modules": [
+    { "id": "case-introduction", "title": { "en": "THE CASE FILE", "zh": "案件卷宗" }, "summary": { "en": "The setting, current case, and your task in this interface.", "zh": "故事地点、当前案件，以及你在界面中的任务。" }, "triggerScreen": "opening", "steps": [
+      { "id": "setting", "text": { "en": "Blackwood City, Massachusetts, is the setting. The case centers on Blackwood University's Neuroscience Research Center.", "zh": "故事发生在马萨诸塞州的 Blackwood City。案件围绕 Blackwood University 神经科学研究中心展开。" } },
+      { "id": "incident", "text": { "en": "Dr. Elias Voss is dead. PROJECT ECHO data is missing. Noah Reed was found at the scene and is the current primary suspect.", "zh": "Dr. Elias Voss 已死亡。PROJECT ECHO 数据失踪。Noah Reed 在现场被发现，目前是主要嫌疑人。" } },
+      { "id": "task", "text": { "en": "Your task in this interface is to review the available record, compare accounts, and write an explanation the record can support. This tutorial does not assign you new legal authority or reveal what happened.", "zh": "你在这个界面中的任务是审阅现有记录、比对说法，并写下记录能够支持的解释。本教程不会赋予你新的法律权限，也不会揭示案发真相。" } }
+    ] },
+    { "id": "investigation", "title": { "en": "READ THE ROOM", "zh": "观察现场" }, "summary": { "en": "Move between locations and inspect listed points without treating inspection as proof.", "zh": "切换地点并检查清单项目；检查记录不等于事实证明。" }, "triggerScreen": "investigation", "steps": [
+      { "id": "locations", "target": ".location-rail", "text": { "en": "The location rail changes the place under review. Locations stay available, so you can return later.", "zh": "地点栏用于切换审查地点。地点会保持可访问，你之后可以返回。" } },
+      { "id": "safe-point", "target": "[data-action='inspect'][data-id='case-board']", "requiredAction": "safe-case-inspection", "text": { "en": "Inspection points are labeled controls. For a safe first action, inspect Case file index at the police station. It has no evidence record attached.", "zh": "检查点以带标签的控件显示。先检查警局的 Case file index 作为安全示例。它没有关联证据记录。" } },
+      { "id": "discovery", "text": { "en": "A point with a registry reference can add that listed item to your archive. Discovery records your review; it does not authenticate the source or make it admissible. Inspecting never authorizes moving an item.", "zh": "关联登记编号的检查点可以将该条目加入档案。发现只记录你查看过它，并不认证来源或使其自动可采。检查也不代表获准移动物品。" } }
+    ] },
+    { "id": "evidence-archive", "title": { "en": "A RECORD IS NOT A VERDICT", "zh": "档案不是裁决" }, "summary": { "en": "Read registry identifiers and keep source quality separate from discovery.", "zh": "理解登记编号，并将来源质量与发现状态分开。" }, "triggerScreen": "evidence", "steps": [
+      { "id": "identity", "text": { "en": "Evidence ID is the registry reference used to find the same item elsewhere. Evidence Type is its broad category, not a rating of strength. Source tells you which original material or design reference is described and whether it was supplied.", "zh": "Evidence ID 是用于在其他界面查找同一条目的登记编号。Evidence Type 表示大类，不是证据强度评级。Source 说明条目描述的是哪种原始材料或设计参考，以及原件是否提供。" } },
+      { "id": "quality", "text": { "en": "Authenticity asks whether an item is what it claims to be. Integrity asks whether it is complete and unchanged. Chain of Custody tracks who handled, transferred, and stored it; missing links remain missing.", "zh": "Authenticity 关注材料是否真实。Integrity 关注材料是否完整且未被改动。Chain of Custody 记录谁接触、移交和保存过材料；缺失环节仍然缺失。" } },
+      { "id": "legal", "text": { "en": "Legal use shows the current design status, not a court ruling. DISCOVERED means the reference entered your file. UNVERIFIED means the underlying source has not been authenticated. Disputed or conditional status still needs review. The tutorial changes none of these fields.", "zh": "Legal use 显示当前设计状态，不是法院裁定。DISCOVERED 表示编号进入档案；UNVERIFIED 表示底层来源尚未认证。有争议或条件性状态仍需审查。本教程不会更改任何字段。" } }
+    ] },
+    { "id": "interrogation", "title": { "en": "ASK. COMPARE. RETURN TO THE RECORD.", "zh": "提问、比对、回看记录。" }, "summary": { "en": "Choose a person and topic, present discovered references, and keep questions open when needed.", "zh": "选择人物与话题，呈交已发现材料，必要时保留未解问题。" }, "triggerScreen": "interviews", "steps": [
+      { "id": "ask", "text": { "en": "Choose a person, then select an available topic. The interaction history keeps your earlier questions and draft responses.", "zh": "先选人物，再选择当前可用的话题。交互记录会保留之前的问题和草拟回答。" } },
+      { "id": "present", "target": "[data-form='present-evidence']", "text": { "en": "Use PRESENT REFERENCE to put a discovered record beside a question. Select a topic context when it applies. MARK UNRESOLVED saves your question without turning it into testimony.", "zh": "使用 PRESENT REFERENCE 将已发现记录带入问题，并在适用时选择话题上下文。MARK UNRESOLVED 只保存疑问，不会把它变成证词。" } },
+      { "id": "compare", "text": { "en": "An answer may be mistaken, incomplete, misleading, or shaped by personal interests. Tone and demeanor are not truth tests. Return to the archive to check what a record actually says.", "zh": "回答可能错误、不完整、具有误导性，或受到个人利益影响。语气和举止不能判断真假。返回档案核对材料实际写了什么。" } }
+    ] },
+    { "id": "timeline", "title": { "en": "TIME NEEDS A SOURCE", "zh": "时间需要来源" }, "summary": { "en": "Compare event records while keeping design references and authenticated times distinct.", "zh": "比较事件记录，同时区分设计参考与已认证时间。" }, "triggerScreen": "timeline", "steps": [
+      { "id": "compare", "target": "[data-change='timeline-filter']", "text": { "en": "Use the timeline to compare listed events and filter by person. Read time source, precision, authentication, and related records before treating two times as comparable.", "zh": "用时间线比较事件并按人物筛选。判断两个时间能否比较前，先看时间来源、精度、认证状态和关联记录。" } },
+      { "id": "time-types", "text": { "en": "Original record time comes from the original system or file. Calibrated time requires an independently documented clock offset. A design/reference time comes from design notes. An inferred time is a conclusion and must remain labeled as inference.", "zh": "原始记录时间来自原始系统或文件。校准时间需要独立记录的时钟偏差。设计参考时间来自设计笔记。推测时间属于结论，必须标为推论。" } },
+      { "id": "dig004", "text": { "en": "DIG-004's 22:06 is a design reference only. Original terminal time, server event time, time zone, and authentication remain unprovided or unverified. The timeline does not upgrade them.", "zh": "DIG-004 的 22:06 仅为设计参考。原始终端时间、服务器事件时间、时区和认证仍未提供或未验证。时间线不会提升其状态。" } }
+    ] },
+    { "id": "deduction-board", "title": { "en": "STATE THE LINK, NOT THE ANSWER", "zh": "说明联系，不要猜答案" }, "summary": { "en": "Build and revise your own links; practice using materials kept outside the case board.", "zh": "自行建立并修正联系；用与案件隔离的材料练习。" }, "triggerScreen": "deduction", "steps": [
+      { "id": "nodes", "text": { "en": "Case nodes can be discovered records, people, or visible timeline events. Add them yourself; unknown records remain unavailable. The board does not supply an answer.", "zh": "案件节点可以是已发现记录、人物或已显示的时间事件。节点由你自行添加；未发现的记录不可用。推理板不会替你给答案。" } },
+      { "id": "practice", "requiresPractice": true, "text": { "en": "Complete the separate training exercise below. Choose a relation and write the narrowest claim these fictional notes support. The exercise never enters the case board.", "zh": "完成下方独立教学练习。选择一种关系，并写出这些虚构记录所能支持的最窄结论。练习不会进入案件推理板。" } },
+      { "id": "revise", "text": { "en": "CORROBORATES means the contents support a narrow shared point; CONTRADICTS means they conflict; CONTEXTUALIZES adds background; EXCLUDES rules against a specific explanation; INCOMPLETE marks a missing link; OVERTURNED records a link later changed. Write why, then edit, delete, or undo when your view changes. A relation never authenticates a source or decides guilt.", "zh": "CORROBORATES 表示内容支持一个范围有限的共同点；CONTRADICTS 表示冲突；CONTEXTUALIZES 补充背景；EXCLUDES 排除某个具体解释；INCOMPLETE 表示联系尚不完整；OVERTURNED 表示旧联系后来被修正。写明理由，并在判断变化时编辑、删除或撤销。关系不会认证来源，也不裁定有罪。" } }
+    ] },
+    { "id": "final-accusation", "title": { "en": "EXPLAIN WHAT THE RECORD CAN CARRY", "zh": "说明记录能够支撑什么" }, "summary": { "en": "Prepare a review draft and distinguish inference from legal proof.", "zh": "填写复核草稿，并区分推理与法律证明。" }, "triggerScreen": "verdict", "steps": [
+      { "id": "draft", "text": { "en": "Record the person, motive, sequence, supporting references, alternative explanation, and unresolved source or procedure concerns you believe the file supports. This saves a review draft; it does not charge anyone or choose an ending.", "zh": "记录档案所支持的人物、动机、经过、参考材料、替代解释及未解来源或程序问题。这会保存复核草稿，不会自动起诉任何人或选择结局。" } },
+      { "id": "proof", "text": { "en": "A sound inference and a legally supportable case are different questions. Authenticity, completeness, independent support, lawful acquisition, and custody may matter. Current ending gates remain unchanged; no fixed evidence combination guarantees THE FINAL VERDICT.", "zh": "合理推论与法律上能够支持的案件是两个问题。真实性、完整性、独立支持、合法获取和保管链都可能重要。现有结局门槛不变，也不存在保证触发 THE FINAL VERDICT 的固定证据组合。" } },
+      { "id": "choice", "text": { "en": "Your investigation decisions and evidence handling affect the available route. Review the recorded reasons and limitations before proceeding. The tutorial does not reveal an answer.", "zh": "调查决策和证据处理会影响可用路线。继续之前，请审阅已记录的理由与限制。本教程不会揭示答案。" } }
+    ] }
+  ],
+  "controls": {
+    "en": "Mouse: select controls. Keyboard: Tab or Shift+Tab moves focus; Enter or Space activates a button; Escape closes the current field note without leaving the case.",
+    "zh": "鼠标：选择界面控件。键盘：Tab 或 Shift+Tab 移动焦点；Enter 或空格执行按钮；Escape 关闭当前提示但不离开案件。"
+  },
+  "practice": {
+    "label": "TUTORIAL EXAMPLE — NOT CASE EVIDENCE",
+    "records": [
+      { "id": "PRACTICE-A", "text": { "en": "Fictional maintenance checklist — Room 4 window recorded CLOSED at 09:00.", "zh": "虚构维修清单——Room 4 窗户记录为 09:00 CLOSED。" } },
+      { "id": "PRACTICE-B", "text": { "en": "Fictional inspection checklist — Room 4 window recorded CLOSED at 09:00.", "zh": "虚构检查清单——Room 4 窗户记录为 09:00 CLOSED。" } }
+    ],
+    "instruction": {
+      "en": "What narrow point do these two training notes share? Choose a relation and explain it in your own words. The notes do not establish the physical condition of a real window.",
+      "zh": "这两份练习记录共同说明了什么范围有限的事实？选择关系并用自己的话解释。它们不能证明真实窗户的物理状态。"
+    }
+  }
+}

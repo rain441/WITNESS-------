@@ -1,0 +1,1219 @@
+[
+  {
+    "id": "PHY-001",
+    "name": "Brass Paperweight Record",
+    "category": "PHYSICAL",
+    "sourceDescription": "The approved design describes a paperweight left on the desk. No original item image or lab record is supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "voss"
+    ],
+    "events": [
+      "TL-15",
+      "TL-25"
+    ],
+    "risks": [
+      "RISK-02"
+    ],
+    "hotspot": "paperweight",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J01"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "voss"
+    ],
+    "discoveryLocations": [
+      "Voss Office"
+    ],
+    "originalSource": "The approved design describes a paperweight left on the desk. No original item image or lab record is supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "If authenticated, the design-described trace and injury comparison may support a homicide-related contact inference.",
+    "alternativeInterpretation": "Trace could be transferred, contaminated, or unrelated to the fatal act; collection and wiping method are unresolved.",
+    "limitations": "Cannot identify who wielded the object or establish time of contact by itself.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Brass paperweight record” at Voss Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ESSENTIAL",
+    "verifiedSourceOriginId": "ORIGIN-SCENE-PAPERWEIGHT"
+  },
+  {
+    "id": "PHY-002",
+    "name": "Noah Reed Clothing Record",
+    "category": "PHYSICAL",
+    "sourceDescription": "The approved design refers to blood on Noah's clothing. No original photographs or lab report are supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "voss"
+    ],
+    "events": [
+      "TL-15",
+      "TL-16",
+      "TL-21",
+      "TL-25"
+    ],
+    "risks": [],
+    "hotspot": "clothing",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J01"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "voss"
+    ],
+    "discoveryLocations": [
+      "Voss Office"
+    ],
+    "originalSource": "The approved design refers to blood on Noah's clothing. No original photographs or lab report are supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "If authenticated, the clothing record can support that Noah had contact with Voss’s blood.",
+    "alternativeInterpretation": "The transfer may have occurred during contact after the injury; timing and mechanism are not established by the index.",
+    "limitations": "Blood presence alone cannot establish who caused the injury or when transfer occurred.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Clothing evidence record” at Voss Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-LAB-CLOTHING"
+  },
+  {
+    "id": "PHY-003",
+    "name": "Voss Office Scene Documentation",
+    "category": "PHYSICAL",
+    "sourceDescription": "The approved design describes photographs documenting the office and initial object positions. Original images are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "voss"
+    ],
+    "events": [
+      "TL-24",
+      "TL-25",
+      "TL-36"
+    ],
+    "risks": [],
+    "hotspot": "scene-record",
+    "relatedStatements": [
+      "ST-J01",
+      "ST-J02"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "voss"
+    ],
+    "discoveryLocations": [
+      "Voss Office"
+    ],
+    "originalSource": "The approved design describes photographs documenting the office and initial object positions. Original images are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A properly authenticated image set can preserve scene positions and later comparisons.",
+    "alternativeInterpretation": "Images capture only selected moments and angles; they may omit movement outside the frame or before documentation.",
+    "limitations": "The index is not the original photographs and does not identify the person who moved an object.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Scene documentation” at Voss Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "OPTIONAL",
+    "verifiedSourceOriginId": "ORIGIN-SCENE-PHOTOS"
+  },
+  {
+    "id": "DIG-001",
+    "name": "North Annex Access and Exit Alarm Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The approved design describes access and exit alarm records. Raw system records are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "claire"
+    ],
+    "events": [
+      "TL-02",
+      "TL-04",
+      "TL-09",
+      "TL-10",
+      "TL-12",
+      "TL-19",
+      "TL-20",
+      "TL-21",
+      "TL-35"
+    ],
+    "risks": [],
+    "hotspot": "access",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J02"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The approved design describes access and exit alarm records. Raw system records are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "If authenticated, the access index may establish recorded credential events.",
+    "alternativeInterpretation": "A credential event does not prove who physically used the credential or where a person remained afterward.",
+    "limitations": "Cannot alone establish presence inside Voss’s office or the fatal act.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Access record index” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ALTERNATIVE",
+    "verifiedSourceOriginId": "ORIGIN-CAMPUS-ACCESS"
+  },
+  {
+    "id": "DIG-002",
+    "name": "North Annex Corridor Camera Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The approved design describes corridor and related entrance coverage only. No original footage or coverage map is supplied; no office interior or strike is shown.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "claire"
+    ],
+    "events": [
+      "TL-09",
+      "TL-10",
+      "TL-12",
+      "TL-19",
+      "TL-20",
+      "TL-21",
+      "TL-35"
+    ],
+    "risks": [
+      "VAL-02"
+    ],
+    "hotspot": "corridor",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J02"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The approved design describes corridor and related entrance coverage only. No original footage or coverage map is supplied; no office interior or strike is shown.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "If coverage and clock are authenticated, the index may establish activity in covered corridor and entrance areas.",
+    "alternativeInterpretation": "Blind spots and the unverified coverage map limit what absence from footage means.",
+    "limitations": "Does not show the office interior or the killing; cannot identify the person in an unverified image.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Corridor recording index” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ALTERNATIVE",
+    "verifiedSourceOriginId": "ORIGIN-CAMPUS-CCTV"
+  },
+  {
+    "id": "DIG-003",
+    "name": "Campus Call Point and Dispatch Event Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The approved design describes call-point and dispatch events as possible clock-calibration anchors. Raw records are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "carter"
+    ],
+    "events": [
+      "TL-22",
+      "TL-23",
+      "TL-35"
+    ],
+    "risks": [],
+    "hotspot": "callbox",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J02"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "carter"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The approved design describes call-point and dispatch events as possible clock-calibration anchors. Raw records are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "If source records are authenticated, a call-point/dispatch event can serve as a separate time anchor.",
+    "alternativeInterpretation": "Clock alignment and event handling remain unverified.",
+    "limitations": "Does not prove who made the call unless the source record identifies them.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Campus call and dispatch index” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ALTERNATIVE",
+    "verifiedSourceOriginId": "ORIGIN-CAMPUS-DISPATCH"
+  },
+  {
+    "id": "DIG-004",
+    "name": "ECHO Terminal Authentication and Drive Ejection Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The design references a drive ejection event. Original terminal time, server event time, time zone, and authentication remain separate and unverified.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah"
+    ],
+    "events": [
+      "TL-17"
+    ],
+    "risks": [
+      "VAL-01"
+    ],
+    "hotspot": "terminal",
+    "timeFields": {
+      "originalTerminalTime": null,
+      "serverEventTime": null,
+      "timeZone": null,
+      "authenticationStatus": "UNVERIFIED",
+      "designReferenceTime": "22:06",
+      "designReferenceLabel": "Unverified design chronology only"
+    },
+    "relatedStatements": [],
+    "relatedCharacters": [
+      "noah"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The design references a drive ejection event. Original terminal time, server event time, time zone, and authentication remain separate and unverified.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "The design references a drive-ejection event at the terminal.",
+    "alternativeInterpretation": "The terminal’s raw time, server event time, time zone, conversion, and authentication are not supplied.",
+    "limitations": "The design reference 22:06 is not an authenticated timestamp and does not by itself identify the operator.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Terminal event record” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ESSENTIAL",
+    "verifiedSourceOriginId": "ORIGIN-ECHO-TERMINAL"
+  },
+  {
+    "id": "DIG-005",
+    "name": "Read-only Drive Forensic Image Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The design describes an image made from the recovered drive. The source drive and forensic image are not supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah"
+    ],
+    "events": [
+      "TL-32"
+    ],
+    "risks": [],
+    "hotspot": "drive",
+    "relatedStatements": [],
+    "relatedCharacters": [
+      "noah"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The design describes an image made from the recovered drive. The source drive and forensic image are not supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A verified read-only forensic image could support analysis of the recovered drive contents.",
+    "alternativeInterpretation": "The original drive, imaging process, and image are absent.",
+    "limitations": "Cannot establish who hid or recovered the drive without independent records.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Recovered drive record” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ESSENTIAL",
+    "verifiedSourceOriginId": "ORIGIN-FORENSIC-IMAGE"
+  },
+  {
+    "id": "DIG-006",
+    "name": "Meeting Audio Export Access Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The design refers to an export access record. No raw audit trail is supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah"
+    ],
+    "events": [
+      "TL-08a"
+    ],
+    "risks": [
+      "RISK-03"
+    ],
+    "hotspot": "access-history",
+    "relatedStatements": [],
+    "relatedCharacters": [
+      "noah"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The design refers to an export access record. No raw audit trail is supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "An authenticated export-access log could identify a recorded export action.",
+    "alternativeInterpretation": "No raw audit trail or account attribution is supplied.",
+    "limitations": "Cannot establish what audio content was exported or who physically controlled a device by itself.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Recording access index” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-MEETING-EXPORT"
+  },
+  {
+    "id": "DIG-007",
+    "name": "Scene Image File and Metadata Index",
+    "category": "DIGITAL",
+    "sourceDescription": "The design describes metadata associated with the original scene photograph set. The files are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "carter"
+    ],
+    "events": [
+      "TL-25",
+      "TL-36"
+    ],
+    "risks": [],
+    "hotspot": "scene-record",
+    "relatedStatements": [
+      "ST-J01"
+    ],
+    "relatedCharacters": [
+      "carter"
+    ],
+    "discoveryLocations": [
+      "Voss Office"
+    ],
+    "originalSource": "The design describes metadata associated with the original scene photograph set. The files are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "Authenticated metadata may assist with file origin and chronology.",
+    "alternativeInterpretation": "Metadata can be altered and requires original files and verification.",
+    "limitations": "Cannot substitute for the image itself or prove the scene’s complete state.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Scene documentation” at Voss Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "OPTIONAL",
+    "verifiedSourceOriginId": "ORIGIN-SCENE-METADATA"
+  },
+  {
+    "id": "DOC-001",
+    "name": "Voss Correspondence and Draft Index",
+    "category": "DOCUMENTARY",
+    "sourceDescription": "The approved design describes emails, report drafts, and version records. Source documents are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "voss",
+      "noah",
+      "claire"
+    ],
+    "events": [
+      "TL-03",
+      "TL-06",
+      "TL-07",
+      "TL-11",
+      "TL-14",
+      "TL-13"
+    ],
+    "risks": [],
+    "hotspot": "voss-records",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-C02"
+    ],
+    "relatedCharacters": [
+      "voss",
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "University Archive"
+    ],
+    "originalSource": "The approved design describes emails, report drafts, and version records. Source documents are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "Authenticated correspondence and drafts may establish what Voss planned to report and the dispute over data responsibility.",
+    "alternativeInterpretation": "A draft may be tentative or incomplete; authorship and version history require verification.",
+    "limitations": "Does not prove that a person acted on the threat or committed homicide.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Voss correspondence index” at University Archive.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ESSENTIAL",
+    "verifiedSourceOriginId": "ORIGIN-VOSS-CORRESPONDENCE"
+  },
+  {
+    "id": "DOC-002",
+    "name": "Claire ECHO Comparison Copy Index",
+    "category": "DOCUMENTARY",
+    "sourceDescription": "The design describes a comparison copy held by Claire. Source, creation, and custody are unverified.",
+    "sourceStatus": "PROVENANCE PENDING",
+    "integrity": "COMPROMISED UNTIL VERIFIED",
+    "custody": "Unofficial personal copy; provenance pending",
+    "legalUse": "CONDITIONAL; NOT ADMISSIBLE ALONE",
+    "characters": [
+      "claire",
+      "voss"
+    ],
+    "events": [
+      "TL-05",
+      "TL-09",
+      "TL-10",
+      "TL-33",
+      "TL-37"
+    ],
+    "risks": [
+      "RISK-05"
+    ],
+    "hotspot": "claire-copy",
+    "relatedStatements": [
+      "ST-C01",
+      "ST-C02"
+    ],
+    "relatedCharacters": [
+      "claire",
+      "voss"
+    ],
+    "discoveryLocations": [
+      "University Archive"
+    ],
+    "originalSource": "The design describes a comparison copy held by Claire. Source, creation, and custody are unverified.",
+    "authenticityStatus": "PROVENANCE PENDING",
+    "integrityStatus": "COMPROMISED UNTIL VERIFIED",
+    "chainOfCustodyStatus": "INCOMPLETE (PERSONAL COPY)",
+    "legalStatus": "CONDITIONAL",
+    "supportingInterpretation": "A verified comparison copy may reveal differences in ECHO records.",
+    "alternativeInterpretation": "Its provenance, creation history, and custody are unresolved.",
+    "limitations": "Cannot be treated as an original source dataset or prove who made a change.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Claire copy record” at University Archive.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "COMPROMISED UNTIL VERIFIED",
+    "legalAdmissibility": "CONDITIONAL",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "OPTIONAL",
+    "verifiedSourceOriginId": "ORIGIN-CLAIRE-COPY"
+  },
+  {
+    "id": "DOC-003",
+    "name": "Evidence Discovery and Transfer Log Index",
+    "category": "DOCUMENTARY",
+    "sourceDescription": "The design references evidence discovery and transfer records. Signed source documents are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "carter"
+    ],
+    "events": [
+      "TL-24",
+      "TL-25",
+      "TL-27",
+      "TL-28",
+      "TL-29",
+      "TL-31",
+      "TL-32",
+      "TL-35",
+      "TL-37"
+    ],
+    "risks": [],
+    "hotspot": "custody",
+    "relatedStatements": [
+      "ST-J01",
+      "ST-J02",
+      "ST-C02"
+    ],
+    "relatedCharacters": [
+      "carter"
+    ],
+    "discoveryLocations": [
+      "University Archive"
+    ],
+    "originalSource": "The design references evidence discovery and transfer records. Signed source documents are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A complete signed log may document discovery and transfers.",
+    "alternativeInterpretation": "The referenced log is not supplied; gaps cannot be filled by this index.",
+    "limitations": "Cannot authenticate the evidence itself or repair missing collection records.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Evidence handling record” at University Archive.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-EVIDENCE-LOG"
+  },
+  {
+    "id": "AUD-001",
+    "name": "Noah Submitted Edited Clip Record",
+    "category": "AUDIO",
+    "sourceDescription": "The design describes a clip Noah submitted. The original device, audio file, and transcript are absent; playback is disabled.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "claire"
+    ],
+    "events": [
+      "TL-08b",
+      "TL-26"
+    ],
+    "risks": [
+      "RISK-03"
+    ],
+    "hotspot": "edited-audio",
+    "relatedStatements": [
+      "ST-N01"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Audio Review Room"
+    ],
+    "originalSource": "The design describes a clip Noah submitted. The original device, audio file, and transcript are absent; playback is disabled.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "The design identifies a clip submitted by Noah and intended to influence the investigation.",
+    "alternativeInterpretation": "The original device, file, and transcript are absent; edit history and completeness are unresolved.",
+    "limitations": "Cannot be treated as the full meeting recording or as direct proof of murder.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Submitted clip record” at Audio Review Room.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-NOAH-CLIP"
+  },
+  {
+    "id": "AUD-002",
+    "name": "Notified Project Meeting Source Audio Index",
+    "category": "AUDIO",
+    "sourceDescription": "Approved as a notified project-recording design basis. Original source audio is absent; authenticity, completeness, and admissibility are not presumed.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "claire"
+    ],
+    "events": [
+      "TL-08a"
+    ],
+    "risks": [
+      "RISK-03"
+    ],
+    "hotspot": "source-audio",
+    "relatedStatements": [],
+    "relatedCharacters": [
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Audio Review Room"
+    ],
+    "originalSource": "Approved as a notified project-recording design basis. Original source audio is absent; authenticity, completeness, and admissibility are not presumed.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "The design establishes a notified project-recording basis that is to be compared separately with Noah’s clip.",
+    "alternativeInterpretation": "The original source recording is absent; notification does not automatically prove authenticity, completeness, or admissibility.",
+    "limitations": "Cannot authenticate AUD-001 without the source file and a documented comparison.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Project meeting source record” at Audio Review Room.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-MEETING-ARCHIVE"
+  },
+  {
+    "id": "FOR-001",
+    "name": "Autopsy and Time-of-Death Range Report Index",
+    "category": "FORENSIC",
+    "sourceDescription": "The design references an autopsy and a time range. The actual report and range are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "voss"
+    ],
+    "events": [
+      "TL-15",
+      "TL-25"
+    ],
+    "risks": [],
+    "hotspot": "autopsy",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J01"
+    ],
+    "relatedCharacters": [
+      "voss"
+    ],
+    "discoveryLocations": [
+      "Voss Office"
+    ],
+    "originalSource": "The design references an autopsy and a time range. The actual report and range are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "An authenticated report could establish cause and a time-of-death range.",
+    "alternativeInterpretation": "The report and actual range are absent; the design time of 22:02 is not a medical estimate.",
+    "limitations": "Cannot identify the killer or prove a minute-specific time.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Autopsy summary record” at Voss Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ESSENTIAL",
+    "verifiedSourceOriginId": "ORIGIN-CORONER-AUTOPSY"
+  },
+  {
+    "id": "FOR-002",
+    "name": "Paperweight Trace and Injury Comparison Report Index",
+    "category": "FORENSIC",
+    "sourceDescription": "The design describes trace at the paperweight base seam and a compatible injury pattern. No report or sampling record is supplied; wiping details remain open.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "voss"
+    ],
+    "events": [
+      "TL-15",
+      "TL-25"
+    ],
+    "risks": [
+      "RISK-02"
+    ],
+    "hotspot": "paperweight-report",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-J01"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "voss"
+    ],
+    "discoveryLocations": [
+      "Forensic Review"
+    ],
+    "originalSource": "The design describes trace at the paperweight base seam and a compatible injury pattern. No report or sampling record is supplied; wiping details remain open.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A validated comparison may support compatibility between trace and injury patterns.",
+    "alternativeInterpretation": "Sampling, examination methods, and report are absent; wiping details remain open.",
+    "limitations": "Compatibility is not individual identification and does not establish timing.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Trace comparison report index” at Forensic Review.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-FORENSIC-TRACE"
+  },
+  {
+    "id": "FOR-003",
+    "name": "Camera Clock Calibration Report Index",
+    "category": "FORENSIC",
+    "sourceDescription": "The design references a calibration report derived from camera, call-point, and access records. No raw inputs or report are supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "carter"
+    ],
+    "events": [
+      "TL-35"
+    ],
+    "risks": [
+      "VAL-02"
+    ],
+    "hotspot": "clock-report",
+    "relatedStatements": [
+      "ST-J02"
+    ],
+    "relatedCharacters": [
+      "noah",
+      "carter"
+    ],
+    "discoveryLocations": [
+      "Forensic Review"
+    ],
+    "originalSource": "The design references a calibration report derived from camera, call-point, and access records. No raw inputs or report are supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A validated multi-anchor analysis could explain a camera clock offset.",
+    "alternativeInterpretation": "Raw camera, access, and call-point records and the report are absent.",
+    "limitations": "Cannot certify corrected timestamps until source records and method are reviewed.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Clock calibration report index” at Forensic Review.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ALTERNATIVE",
+    "verifiedSourceOriginId": "ORIGIN-FORENSIC-CLOCK"
+  },
+  {
+    "id": "FOR-004",
+    "name": "Audio Source and Edit Comparison Report Index",
+    "category": "FORENSIC",
+    "sourceDescription": "The design references comparison of AUD-001, AUD-002, and DIG-006. No audio, analysis files, or report are supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah",
+      "claire"
+    ],
+    "events": [],
+    "risks": [
+      "RISK-03"
+    ],
+    "hotspot": "audio-analysis",
+    "relatedStatements": [],
+    "relatedCharacters": [
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Audio Review Room"
+    ],
+    "originalSource": "The design references comparison of AUD-001, AUD-002, and DIG-006. No audio, analysis files, or report are supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A verified comparison could establish differences between source audio and the submitted clip.",
+    "alternativeInterpretation": "Audio files, analysis files, and report are absent.",
+    "limitations": "Cannot prove the homicide or the editor’s identity by itself.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Audio comparison report index” at Audio Review Room.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-FORENSIC-AUDIO"
+  },
+  {
+    "id": "TES-001",
+    "name": "Noah Initial Interview Record",
+    "category": "TESTIMONIAL",
+    "sourceDescription": "The design refers to an interview beginning at 23:08. Full recording, transcript, rights notice, and custody records are absent.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah"
+    ],
+    "events": [
+      "TL-26",
+      "TL-27",
+      "TL-13"
+    ],
+    "risks": [
+      "RISK-01"
+    ],
+    "hotspot": "initial-interview",
+    "relatedStatements": [
+      "ST-N01"
+    ],
+    "relatedCharacters": [
+      "noah"
+    ],
+    "discoveryLocations": [
+      "Blackwood Police Department",
+      "Interview Room"
+    ],
+    "originalSource": "The design refers to an interview beginning at 23:08. Full recording, transcript, rights notice, and custody records are absent.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A complete, lawful, authenticated interview record could preserve Noah’s account and changes.",
+    "alternativeInterpretation": "Transcript, recording, rights notice, and chain of custody are absent.",
+    "limitations": "Not a sole verdict pillar; cannot be treated as a reliable confession.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Initial interview record” at Blackwood Police Department. Inspect “Noah interview record” at Interview Room.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "SUPPORTING",
+    "verifiedSourceOriginId": "ORIGIN-INTERVIEW-NOAH"
+  },
+  {
+    "id": "TES-002",
+    "name": "Claire Interview Record",
+    "category": "TESTIMONIAL",
+    "sourceDescription": "The design references Claire's interview and withheld archive-room activity. No transcript is supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "claire"
+    ],
+    "events": [
+      "TL-33"
+    ],
+    "risks": [],
+    "hotspot": "claire-interview",
+    "relatedStatements": [
+      "ST-C01",
+      "ST-C02"
+    ],
+    "relatedCharacters": [
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Interview Room"
+    ],
+    "originalSource": "The design references Claire's interview and withheld archive-room activity. No transcript is supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A verified interview may preserve Claire’s explanation of her copy and omissions.",
+    "alternativeInterpretation": "No transcript or source recording is supplied.",
+    "limitations": "Cannot prove murder from her conflict or concealment.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Claire interview record” at Interview Room.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ALTERNATIVE",
+    "verifiedSourceOriginId": "ORIGIN-INTERVIEW-CLAIRE"
+  },
+  {
+    "id": "TES-003",
+    "name": "Carter Scene Notes and Calibration Record",
+    "category": "TESTIMONIAL",
+    "sourceDescription": "The design references Carter's scene notes and clock-calibration explanation. No source record is supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "carter"
+    ],
+    "events": [
+      "TL-24",
+      "TL-35"
+    ],
+    "risks": [],
+    "hotspot": "carter-record",
+    "relatedStatements": [
+      "ST-J01",
+      "ST-J02"
+    ],
+    "relatedCharacters": [
+      "carter"
+    ],
+    "discoveryLocations": [
+      "Interview Room"
+    ],
+    "originalSource": "The design references Carter's scene notes and clock-calibration explanation. No source record is supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A verified scene note may explain Carter’s actions and investigative procedure.",
+    "alternativeInterpretation": "The notes and calibration record are absent.",
+    "limitations": "An investigator’s account is not an independent device record.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Carter scene and calibration notes” at Interview Room.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "OPTIONAL",
+    "verifiedSourceOriginId": "ORIGIN-CARTER-NOTES"
+  },
+  {
+    "id": "TES-004",
+    "name": "Evelyn Prior Assessment Materials Index",
+    "category": "PSYCHOLOGICAL",
+    "sourceDescription": "The design references prior assessment materials and a professional scope note. No clinical file or report is supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "LIMITED CONTEXT ONLY; NEVER PROOF OF GUILT",
+    "characters": [
+      "evelyn",
+      "noah"
+    ],
+    "events": [
+      "TL-30",
+      "TL-34"
+    ],
+    "risks": [],
+    "hotspot": "assessment",
+    "relatedStatements": [
+      "ST-E01"
+    ],
+    "relatedCharacters": [
+      "evelyn",
+      "noah"
+    ],
+    "discoveryLocations": [
+      "Evelyn Shaw Assessment Office"
+    ],
+    "originalSource": "The design references prior assessment materials and a professional scope note. No clinical file or report is supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "LIMITED CONTEXT ONLY",
+    "supportingInterpretation": "A verified assessment may describe the limited clinical material and scope.",
+    "alternativeInterpretation": "The file, authorization, and assessment report are absent.",
+    "limitations": "Never proves guilt, innocence, deception, or the physical crime sequence.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Assessment materials index” at Evelyn Shaw Assessment Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "LIMITED CONTEXT ONLY",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "OPTIONAL",
+    "verifiedSourceOriginId": "ORIGIN-CLINICAL-EVAL"
+  },
+  {
+    "id": "HID-001",
+    "name": "Recovered ECHO Master Drive Record",
+    "category": "HIDDEN",
+    "sourceDescription": "The design says the master drive was found inside a discarded recording-device housing. No original drive, search warrant, or search record is supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "noah"
+    ],
+    "events": [
+      "TL-18",
+      "TL-32"
+    ],
+    "risks": [],
+    "hotspot": "drive",
+    "relatedStatements": [],
+    "relatedCharacters": [
+      "noah"
+    ],
+    "discoveryLocations": [
+      "Neuroscience Laboratory"
+    ],
+    "originalSource": "The design says the master drive was found inside a discarded recording-device housing. No original drive, search warrant, or search record is supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "The design places the master drive in a discarded recording-device housing, later recovered during a search.",
+    "alternativeInterpretation": "Search authority, location records, original drive, and custody are absent.",
+    "limitations": "Does not establish who placed or found it without authenticated surrounding evidence.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Recovered drive record” at Neuroscience Laboratory.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ESSENTIAL",
+    "verifiedSourceOriginId": "ORIGIN-SCENE-RECOVERY"
+  },
+  {
+    "id": "HID-002",
+    "name": "Voss Hidden Handwritten Ledger Index",
+    "category": "HIDDEN",
+    "sourceDescription": "The design describes a hidden ledger behind the lowest desk drawer. No original page images or verified transcription are supplied.",
+    "sourceStatus": "VERIFIED",
+    "integrity": "INTACT",
+    "custody": "VERIFIED",
+    "legalUse": "ADMISSIBLE",
+    "characters": [
+      "voss",
+      "noah",
+      "claire"
+    ],
+    "events": [
+      "TL-14",
+      "TL-37"
+    ],
+    "risks": [
+      "RISK-04"
+    ],
+    "hotspot": "drawer",
+    "relatedStatements": [
+      "ST-N01",
+      "ST-C02"
+    ],
+    "relatedCharacters": [
+      "voss",
+      "noah",
+      "claire"
+    ],
+    "discoveryLocations": [
+      "Voss Office"
+    ],
+    "originalSource": "The design describes a hidden ledger behind the lowest desk drawer. No original page images or verified transcription are supplied.",
+    "authenticityStatus": "VERIFIED",
+    "integrityStatus": "INTACT",
+    "chainOfCustodyStatus": "VERIFIED",
+    "legalStatus": "ADMISSIBLE",
+    "supportingInterpretation": "A verified original ledger could record Voss’s contemporaneous project notes.",
+    "alternativeInterpretation": "Original pages and item-by-item transcription are absent.",
+    "limitations": "Each entry needs corroboration; the ledger alone cannot prove homicide.",
+    "discoveryMethod": "Player inspects the labeled case-file reference; no physical item is handled by this prototype.",
+    "discoveryCondition": "Inspect “Lower drawer trace” at Voss Office.",
+    "reliability": "UNASSESSED — original item and underlying source records were not supplied.",
+    "evidenceIntegrityStatus": "INTACT",
+    "legalAdmissibility": "ADMISSIBLE",
+    "eventLinkStatus": "DESIGN CROSS-REFERENCE; original source records not supplied.",
+    "discoveryLocationStatus": "Prototype hotspot route; not proof of the physical collection location.",
+    "evidenceRole": "ALTERNATIVE",
+    "verifiedSourceOriginId": "ORIGIN-VOSS-LEDGER"
+  }
+]

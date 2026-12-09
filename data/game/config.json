@@ -1,0 +1,18 @@
+{
+  "title": "THE LAST WITNESS",
+  "subtitle": "EVERYONE HAS A SECRET. SOMEONE HAS A PLAN.",
+  "language": "en",
+  "saveKey": "tlw.save.v1",
+  "saveVersion": 1,
+  "sourceStatus": "PHASE 08A INTEGRATED — COMPLETE PLAYABLE CASE",
+  "evidenceBanner": "CASE ARCHIVE — CUMULATIVE CIRCUMSTANTIAL EVIDENCE",
+  "evidenceBannerZh": "案件档案 — 累积间接证据推理",
+  "locationsData": "data/game/locations.json",
+  "charactersData": "data/game/characters.json",
+  "evidenceData": "data/game/evidence.json",
+  "timelineData": "data/game/timeline.json",
+  "dialoguesData": "data/game/dialogues.json",
+  "endingsData": "data/game/endings.json",
+  "assetsPolicy": "All four investigation endings and alternative evidence routes are active.",
+  "storyData": "data/game/story.json"
+}

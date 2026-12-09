@@ -1,0 +1,227 @@
+{
+  "status": "PHASE 08A INTEGRATED — FOUR ENDINGS & ALTERNATIVE ROUTES ACTIVE",
+  "evaluationEnabled": true,
+  "decisionRulesSource": "Consolidated Witness.docx & PHASE 08A Alternative Evidence Routes and Ending Review.",
+  "priority": [
+    "last-witness",
+    "silent-ward",
+    "final-verdict",
+    "lost-truth"
+  ],
+  "lastWitness": {
+    "minimumDistinctMisconductActions": 2,
+    "requiresOffRecordNoahContact": true,
+    "requiresOffRecordAccountAccepted": true,
+    "requiresAudioSourceUnresolvedOrMisrepresented": true,
+    "misconductActions": [
+      "privateHandoff",
+      "concealEvidence",
+      "leakDirection",
+      "acceptClipAsOriginal"
+    ]
+  },
+  "silentWard": {
+    "requiredEvidence": [
+      "TES-004"
+    ],
+    "requiresAssessmentRequest": true,
+    "requiresAssessmentAsPrimaryExplanation": true,
+    "requiresObjectiveCrimeChainIncomplete": true
+  },
+  "inferenceGroups": [
+    {
+      "id": "homicide",
+      "evidence": [
+        "FOR-001",
+        "PHY-001",
+        "FOR-002"
+      ],
+      "routes": [
+        {
+          "id": "homicide-standard",
+          "label": "Forensic & Physical Mechanism",
+          "evidence": ["FOR-001", "PHY-001", "FOR-002"]
+        }
+      ]
+    },
+    {
+      "id": "opportunity",
+      "evidence": [
+        "DIG-001",
+        "DIG-002",
+        "DIG-003",
+        "FOR-003",
+        "DIG-004"
+      ],
+      "routes": [
+        {
+          "id": "opportunity-camera",
+          "label": "Corridor Camera & Access Route",
+          "evidence": ["DIG-001", "DIG-002", "FOR-003", "DIG-004"]
+        },
+        {
+          "id": "opportunity-route-a",
+          "label": "Alternative Route A: Access, Call-Point & Clock Calibration",
+          "evidence": ["DIG-001", "DIG-003", "FOR-003", "DIG-004"]
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "evidence": [
+        "DIG-004",
+        "HID-001",
+        "DIG-005"
+      ],
+      "routes": [
+        {
+          "id": "drive-standard",
+          "label": "Terminal Ejection & Drive Recovery",
+          "evidence": ["DIG-004", "HID-001", "DIG-005"]
+        }
+      ]
+    },
+    {
+      "id": "motive",
+      "evidence": [
+        "DOC-001",
+        "HID-002",
+        "TES-002"
+      ],
+      "routes": [
+        {
+          "id": "motive-standard",
+          "label": "Correspondence, Ledger & Claire Interview",
+          "evidence": ["DOC-001", "HID-002", "TES-002"]
+        },
+        {
+          "id": "motive-route-b",
+          "label": "Alternative Route B: Independent Correspondence & Ledger",
+          "evidence": ["DOC-001", "HID-002"]
+        }
+      ]
+    },
+    {
+      "id": "statement",
+      "evidence": [
+        "TES-001",
+        "DIG-001",
+        "DIG-002",
+        "DIG-004"
+      ],
+      "routes": [
+        {
+          "id": "statement-camera",
+          "label": "Interview vs. Access, Camera & Terminal",
+          "evidence": ["TES-001", "DIG-001", "DIG-002", "DIG-004"]
+        },
+        {
+          "id": "statement-route-a",
+          "label": "Interview vs. Access & Terminal (No Camera Dependency)",
+          "evidence": ["TES-001", "DIG-001", "DIG-004"]
+        }
+      ]
+    },
+    {
+      "id": "editedAudio",
+      "evidence": [
+        "AUD-001",
+        "AUD-002",
+        "DIG-006",
+        "FOR-004"
+      ],
+      "routes": [
+        {
+          "id": "audio-standard",
+          "label": "Audio Source & Edit Comparison",
+          "evidence": ["AUD-001", "AUD-002", "DIG-006", "FOR-004"]
+        }
+      ]
+    }
+  ],
+  "finalVerdict": {
+    "requiredInferenceGroups": [
+      "homicide",
+      "opportunity",
+      "drive",
+      "motive",
+      "statement",
+      "editedAudio"
+    ],
+    "requiredAuthenticatedEvidence": [
+      "FOR-001",
+      "PHY-001",
+      "FOR-002",
+      "DIG-001",
+      "DIG-004",
+      "HID-001",
+      "DIG-005",
+      "DOC-001",
+      "HID-002",
+      "TES-001",
+      "AUD-001",
+      "AUD-002",
+      "DIG-006",
+      "FOR-004",
+      "DOC-003"
+    ],
+    "requiresNoSingleSourceReliance": true,
+    "requiresIndependentSourceOriginsPerInferenceGroup": true
+  },
+  "lostTruth": {
+    "requiredInferenceGroups": [
+      "homicide",
+      "opportunity",
+      "drive",
+      "motive",
+      "statement",
+      "editedAudio"
+    ],
+    "minimumDistinctDamagedLines": 2,
+    "requiresNoVerifiedSubstituteSources": true
+  },
+  "availableSubstituteSources": [],
+  "endings": [
+    {
+      "id": "silent-ward",
+      "title": "THE SILENT WARD",
+      "subtitle": "Lawful evaluation requested; criminal proceedings paused.",
+      "summary": "The evaluation itself does not determine guilt, innocence, criminal responsibility, or automatic hospitalization. Proceedings pause while the formal clinical-legal process runs.",
+      "outcomePreview": [
+        "An evaluation is requested through the lawful case process and proceedings are paused while that process runs. This is not a finding of guilt or innocence and does not mean automatic hospitalization.",
+        "The later recording in the approved ending refers to details of your earlier investigative choices. The implication is that Noah used the assessment route and your own record to support the account he wanted examined."
+      ]
+    },
+    {
+      "id": "final-verdict",
+      "title": "THE FINAL VERDICT",
+      "subtitle": "A complete and procedurally supportable inference chain.",
+      "summary": "No direct killing footage or eyewitness is needed. Cumulative circumstantial reasoning ties every verified record together.",
+      "outcomePreview": [
+        "You submit a complete, corroborated circumstantial case: the homicide mechanism, Noah’s opportunity window, the master drive’s disappearance and recovery, the PROJECT ECHO motive, and the contradictions in Noah’s account are tied to independent verified sources.",
+        "The file proceeds to formal prosecution. Every essential fact is supported by at least two independent, admissible origins with intact chain of custody."
+      ]
+    },
+    {
+      "id": "lost-truth",
+      "title": "THE LOST TRUTH",
+      "subtitle": "A supported inference undermined by procedural defects.",
+      "summary": "Investigative understanding is distinct from admissible proof when evidence handling is compromised.",
+      "outcomePreview": [
+        "You assembled the correct sequence of events, but compromised source handling, private handoffs, or concealed records prevent the file from carrying that conclusion into a reliable prosecution.",
+        "The truth remains an investigative conclusion. Procedural defects cannot be repaired by certainty or by the investigator’s own account."
+      ]
+    },
+    {
+      "id": "last-witness",
+      "title": "THE LAST WITNESS",
+      "subtitle": "The investigation record becomes part of the case.",
+      "summary": "Repeated mishandling, an unrecorded contact, and unresolved audio leave you as the sole witness to what happened off the record.",
+      "outcomePreview": [
+        "The investigation record shows that you leaked direction, mishandled records, and accepted Noah’s unrecorded account while the submitted clip remained unresolved or misrepresented.",
+        "Noah avoids the intended prosecution path. His later message refers to your recorded choices, leaving you as the last person able to describe the contact that was never formally recorded."
+      ]
+    }
+  ],
+  "narrativeStatus": "PHASE 08A INTEGRATED — FULL ENDING SEQUENCES ACTIVE"
+}

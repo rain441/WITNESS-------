@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11100f">
+    <meta name="description" content="Witness，一款黑色电影风格的网页互动推理游戏。整理证词，寻找线索，辨认真相。">
+    <title>Witness — 真相藏在阴影里</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="scripts/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Witness 首页">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-name">WITNESS<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航菜单">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="主导航">
+        <a class="nav-link" href="pages/cases.html">案件档案</a>
+        <a class="nav-link" href="pages/guide.html">调查手册</a>
+        <a class="nav-link nav-link--quiet" href="#about">关于 Witness</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> 一座城市 · 无数个谎言</p>
+          <h1 id="hero-title">真相，<br><span>藏在阴影里。</span></h1>
+          <p class="hero-copy">午夜的雨冲不掉罪证。听完每个人的故事，<br class="desktop-break">再决定谁值得相信。</p>
+          <div class="hero-actions">
+            <a class="button button--primary" href="pages/cases.html">
+              <span>进入案件档案</span><span class="button-arrow" aria-hidden="true">↗</span>
+            </a>
+            <a class="text-link" href="pages/guide.html">了解调查方式 <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="case-stamp" aria-hidden="true">
+            <span>CASE FILE</span><strong>01</strong><span>CLASSIFIED</span>
+          </div>
+        </div>
+        <div class="hero-caption" aria-hidden="true"><span>夜色之城</span><span>经度  —  真相未明</span></div>
+      </section>
+
+      <section class="intro section-shell" id="about" aria-labelledby="intro-title">
+        <div class="section-label"><span>01</span><span class="section-rule"></span><span>游戏简介</span></div>
+        <div class="intro-grid">
+          <h2 id="intro-title">每个人都在<br>讲述自己的<span class="accent">版本。</span></h2>
+          <div class="intro-copy">
+            <p>Witness 是一款以黑色电影为灵感的互动推理游戏。走进雨夜里的城市，阅读证词、梳理线索，在互相矛盾的叙述中找出被掩盖的事实。</p>
+            <a class="text-link" href="pages/cases.html">查看案件档案 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-note" aria-label="游戏状态">
+        <span class="status-dot" aria-hidden="true"></span>
+        <p>档案室开放中<span> · </span>首批案件正在整理</p>
+        <a href="pages/cases.html">前往档案室 <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="index.html">WITNESS<span class="brand-period">.</span></a>
+      <span>一场关于真相的互动推理</span>
+      <span>© <span data-current-year></span> Witness</span>
+    </footer>
+  </body>
+</html>

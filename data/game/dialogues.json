@@ -1,0 +1,358 @@
+{
+  "status": "PHASE 08A INTEGRATED — SIX-STAGE CHARACTER DIALOGUE",
+  "source": "Witness.docx PHASE 01–05 & PHASE 08A Character Dialogue Review",
+  "genericEvidenceResponse": "This reference is now part of the interview record. Its source, integrity, and legal status remain those shown in the case file.",
+  "characters": {
+    "noah": {
+      "opening": "Noah presents as frightened and guarded. He insists he can only speak to fragments of the night—demeanor alone is never proof of truth or guilt.",
+      "topics": [
+        {
+          "nodeId": "N-01",
+          "stage": "STAGE 01 — INITIAL INTERVIEW",
+          "topic": "The night at North Annex",
+          "response": "“I can tell you what I remember. I was working late. Dr. Voss was there, and then the night stopped making sense to me. I don't want to fill in the parts I can't place.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-sequence", "label": "Ask for a sequence", "reply": "Noah repeats that he arrived to check on the ECHO run, heard an argument, and cannot place the exact minutes afterward." },
+            { "id": "ask-gaps", "label": "Ask what he cannot place", "reply": "He points to the interval between leaving the terminal area and returning to find Voss on the floor." }
+          ],
+          "evidenceResponses": {
+            "PHY-002": "“A blood record can place contact in question. It cannot tell you by itself when it happened or who caused the injury.”"
+          }
+        },
+        {
+          "nodeId": "N-02",
+          "stage": "STAGE 02 — BACKGROUND QUESTIONS",
+          "topic": "Memory boundary",
+          "response": "“I remember pieces, not a clock. If I give you a minute I can't support, that would be a guess.”",
+          "requiresEvidence": [],
+          "requiresTopics": ["The night at North Annex"],
+          "choices": [
+            { "id": "ask-memory", "label": "Separate memory from inference", "reply": "You note his claimed memory gaps separately from objective timestamps so neither is confused with the other." },
+            { "id": "move-echo", "label": "Move to PROJECT ECHO", "reply": "Noah nods reluctantly when you shift the questioning toward his work on the project." }
+          ],
+          "evidenceResponses": {
+            "TES-001": "“Look at the initial interview record—I gave you the same boundary then. I never claimed a minute-by-minute log.”"
+          }
+        },
+        {
+          "nodeId": "N-03",
+          "stage": "STAGE 02 — BACKGROUND QUESTIONS",
+          "topic": "PROJECT ECHO",
+          "response": "“I worked with the project data. My access meant I could see parts of the workflow. It doesn't tell you who changed a result, or why.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-access", "label": "Ask about his access scope", "reply": "Noah admits he had write-level access to the ECHO workstation, though he insists others in the lab could view exports." },
+            { "id": "ask-voss-knew", "label": "Ask what Voss knew", "reply": "“He knew the numbers didn't line up. He was drafting something about responsibility before the meeting.”" }
+          ],
+          "evidenceResponses": {
+            "DOC-001": "The correspondence and draft index places Noah’s work beside Voss’s planned report—Voss intended to assign primary responsibility for the ECHO anomalies to Noah.",
+            "DOC-002": "Noah hesitates at the mention of Claire’s comparison copy, noting that an unauthorized copy still needs its origin verified."
+          }
+        },
+        {
+          "nodeId": "N-04",
+          "stage": "STAGE 02 — BACKGROUND QUESTIONS",
+          "topic": "Voss relationship",
+          "response": "“He was my supervisor. I wanted the work to count, and I wanted to keep my place in the lab. Those things can both be true.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-pressure", "label": "Ask about career pressure", "reply": "Noah acknowledges that losing his position over the ECHO audit would have ended his research career." },
+            { "id": "test-motive", "label": "Separate pressure from motive", "reply": "You record the professional conflict as motive context—still requiring physical and digital corroboration." }
+          ],
+          "evidenceResponses": {
+            "DOC-001": "Confronted with Voss’s draft correspondence, Noah concedes that Voss was preparing to name him as the primary point of failure."
+          }
+        },
+        {
+          "nodeId": "N-05",
+          "stage": "STAGE 03 — EVIDENCE PRESSURE",
+          "topic": "Blood and contact evidence",
+          "response": "“A blood record can place contact in question. It cannot tell you by itself when it happened or who caused the injury.”",
+          "requiresEvidence": ["PHY-002"],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-how-contact", "label": "Ask how contact happened", "reply": "Noah claims the blood transferred when he knelt beside Voss after returning to the office." },
+            { "id": "compare-timeline", "label": "Compare with scene timeline", "reply": "You flag the claim for comparison against the calibrated exit, return, and call-point timestamps." }
+          ],
+          "evidenceResponses": {
+            "PHY-001": "Noah avoids looking directly at the paperweight record, repeating that presence in the room does not prove he struck the blow.",
+            "FOR-002": "Shown the trace and injury comparison, Noah falls silent for several seconds before repeating that he cannot explain how the traces formed."
+          }
+        },
+        {
+          "nodeId": "N-06",
+          "stage": "STAGE 04 — CONTRADICTIONS",
+          "topic": "The time you left",
+          "response": "“If those records are authentic, show me what each one actually records. A door event, a camera view, and a dispatch entry aren't the same thing.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "compare-sources", "label": "Compare independent sources", "reply": "You line up the access alarm, corridor/call-point anchors, and terminal activity—exposing an unexplained gap in his departure story." }
+          ],
+          "evidenceResponses": {
+            "DIG-001": "When shown the access and exit alarm index, Noah’s account leaves an unresolved interval between his badge exit and his claimed return.",
+            "DIG-002": "Noah notes the corridor camera does not show inside the office—requiring you to corroborate movement with access and call-point records.",
+            "DIG-004": "Noah cannot reconcile the terminal authentication and drive-ejection event with his claim that he had already left the wing."
+          }
+        },
+        {
+          "nodeId": "N-07",
+          "stage": "STAGE 04 — CONTRADICTIONS",
+          "topic": "The 22:06 reference",
+          "response": "“Is 22:06 the terminal's clock, a server record, or a corrected time? Until that is established, I can't answer a minute as if it were settled.”",
+          "requiresEvidence": ["DIG-004"],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-basis", "label": "Present calibrated timeline", "reply": "Once aligned with the calibrated clock and access logs, the 22:06 ejection sits squarely inside the window before Noah’s 22:11 departure." }
+          ],
+          "evidenceResponses": {
+            "FOR-003": "With the 18-minute clock calibration applied across the campus logs, Noah’s challenge to the sequence loses its footing."
+          }
+        },
+        {
+          "nodeId": "N-08",
+          "stage": "STAGE 05 — PSYCHOLOGICAL REINTERPRETATION",
+          "topic": "The submitted audio clip",
+          "response": "“The clip you brought in and the meeting source are separate records. A difference may tell you something about the clip. It doesn't put me in that room or prove what happened to Dr. Voss.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-why-submit", "label": "Ask why he submitted the clip", "reply": "Noah claims he wanted investigators to hear the tension in the project meetings, without admitting to editing it." },
+            { "id": "compare-cuts", "label": "Compare the cut points", "reply": "You note that the removed context changes who sounded isolated—an effort to steer the narrative rather than direct proof of violence." }
+          ],
+          "evidenceResponses": {
+            "AUD-002": "The project meeting source audio is a separately catalogued notified recording—revealing sentences omitted from Noah’s submitted clip.",
+            "FOR-004": "Confronted with the audio comparison report showing deliberate splicing, Noah insists an edit is not a murder weapon."
+          }
+        },
+        {
+          "nodeId": "N-09",
+          "stage": "STAGE 05 — PSYCHOLOGICAL REINTERPRETATION",
+          "topic": "The recovered drive",
+          "response": "“I told you what I could place. You may have heard that as a complete sequence. Those aren't the same statement.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "quote-statement", "label": "Contrast early account with drive recovery", "reply": "You point out that his early account omitted any mention of the master drive being ejected and hidden in the discarded housing." }
+          ],
+          "evidenceResponses": {
+            "HID-001": "Shown the recovery record from the discarded recording-device housing, Noah refuses to explain how the drive ended up concealed along his exit path.",
+            "DIG-005": "The read-only forensic image ties the recovered drive directly to the disputed ECHO dataset and the 22:06 ejection."
+          }
+        },
+        {
+          "nodeId": "N-10",
+          "stage": "STAGE 06 — FINAL CONFRONTATION",
+          "topic": "Final confrontation",
+          "response": "“Tell me what you can prove, and what you still infer. If the chain is sound, it won't need me to name every link for you.”",
+          "requiresEvidence": ["FOR-001", "PHY-001", "DIG-004", "HID-001"],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "present-homicide", "label": "Present homicide & mechanism chain", "reply": "You lay out the autopsy window, the brass paperweight, and the trace comparison. Noah offers no alternative physical explanation." },
+            { "id": "present-opportunity", "label": "Present opportunity & drive chain", "reply": "You walk through the 22:02–22:18 sequence, the 22:06 drive ejection, and the concealed master drive recovery." },
+            { "id": "present-motive", "label": "Present motive & statement contradictions", "reply": "You place Voss’s planned report and hidden ledger beside Noah’s shifting timeline and edited clip." }
+          ],
+          "evidenceResponses": {
+            "DOC-001": "Noah listens in silence as you connect Voss’s planned report to the fatal confrontation—offering no confession, only quiet resignation."
+          }
+        }
+      ]
+    },
+    "claire": {
+      "opening": "Claire is controlled and professionally guarded. Her conflict with Voss and her omissions require evidence-based questions; neither establishes homicide.",
+      "topics": [
+        {
+          "nodeId": "C-01",
+          "stage": "STAGE 01 — BACKGROUND",
+          "topic": "Voss’s proposed report",
+          "response": "“We disagreed about the project and about who was responsible for its record. That conflict is real. It doesn't tell you what happened in his office.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-dispute", "label": "Ask what the dispute concerned", "reply": "Claire explains she wanted formal correction of the ECHO dataset rather than burying the discrepancies." },
+            { "id": "return-timeline", "label": "Check her timeline", "reply": "She maintains she was away from Voss’s office during the critical 22:00–22:20 window." }
+          ],
+          "evidenceResponses": {
+            "DOC-001": "Shown Voss’s correspondence, Claire confirms the draft reflects the exact dispute over accountability."
+          }
+        },
+        {
+          "nodeId": "C-02",
+          "stage": "STAGE 02 — DISCREPANCIES",
+          "topic": "The ECHO data discrepancies",
+          "response": "“I saw inconsistencies. I kept a comparison copy because I wanted a record of what I had seen. A copy is only useful if its origin can be checked.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-origin", "label": "Ask about the copy's origin", "reply": "Claire admits she exported the comparison subset herself without formal authorization, fearing the master data might vanish." }
+          ],
+          "evidenceResponses": {
+            "HID-002": "Claire is visibly surprised by Voss’s handwritten ledger—she knew numbers were off, but not that Voss kept a separate private accounting."
+          }
+        },
+        {
+          "nodeId": "C-03",
+          "stage": "STAGE 03 — WITHHELD FACT",
+          "topic": "The archive room",
+          "response": "“I left that out because it could end my work here. That explains the omission. It doesn't make the underlying record more reliable.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-proves", "label": "Separate omission from homicide", "reply": "You note that her archive-room visit explains her personal copy, not Voss’s death." }
+          ],
+          "evidenceResponses": {
+            "DIG-001": "Confronted with the access index, Claire admits she entered the archive room earlier to secure her comparison copy.",
+            "DOC-002": "Claire acknowledges DOC-002 is her unauthorized copy, kept for self-protection—its provenance remains distinct from the official evidence chain."
+          }
+        },
+        {
+          "nodeId": "C-04",
+          "stage": "STAGE 03 — COMPARISON COPY",
+          "topic": "Her copy of project records",
+          "response": "“Claire’s copy was kept without authorization. It shows why she protected herself, while independent records must still prove the crime.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [],
+          "evidenceResponses": {
+            "DOC-002": "She reiterates that DOC-002 should be cross-checked against DOC-001 and the forensic drive image rather than relied upon alone."
+          }
+        }
+      ]
+    },
+    "carter": {
+      "opening": "Detective Carter is cautious about what a record proves. His early investigation used uncalibrated time references; every pillar must survive procedural scrutiny.",
+      "topics": [
+        {
+          "nodeId": "J-01",
+          "stage": "STAGE 01 — THRESHOLD",
+          "topic": "Evidence handling",
+          "response": "“A lead tells us where to look. A record has to survive questions about who made it, how it was kept, and what it actually shows.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-physical", "label": "Ask about physical evidence", "reply": "Carter emphasizes pairing the paperweight with autopsy and trace findings rather than relying on a single object." },
+            { "id": "ask-digital", "label": "Ask about digital sources", "reply": "He reminds you that access logs, camera feeds, and terminal ejections must be cross-calibrated." }
+          ],
+          "evidenceResponses": {
+            "DOC-003": "Carter points to the discovery and transfer log as the backbone that keeps every exhibit admissible in court."
+          }
+        },
+        {
+          "nodeId": "J-02",
+          "stage": "STAGE 02 — CALIBRATION",
+          "topic": "Clock calibration",
+          "response": "“Don't subtract a design offset from a timestamp and call it a fact. We need the original source, the calibration method, and a way to reproduce the comparison.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "compare-anchors", "label": "Compare available time anchors", "reply": "Carter walks you through aligning the 18-minute camera lag with the campus access and call-point logs." }
+          ],
+          "evidenceResponses": {
+            "FOR-003": "With FOR-003 verified, the 18-minute offset is formally documented—reconciling the corridor clock with the call-point dispatch."
+          }
+        },
+        {
+          "nodeId": "J-03",
+          "stage": "STAGE 03 — RECORD REVIEW",
+          "topic": "Interview procedure",
+          "response": "“Before you call it a contradiction, pin down the exact question and answer. A summary isn't a transcript, and neither one proves the physical act by itself.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [],
+          "evidenceResponses": {
+            "TES-001": "Carter confirms Noah’s 23:08 initial interview is logged and ready to be tested against the calibrated timeline."
+          }
+        },
+        {
+          "nodeId": "J-04",
+          "stage": "STAGE 02 — SCENE",
+          "topic": "Scene documentation",
+          "response": "“The scene notes capture where items were found before anything was moved—use them as context, not as a substitute for forensic testing.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [],
+          "evidenceResponses": {
+            "PHY-003": "Carter notes the office scene documentation confirms the desk layout and paperweight position."
+          }
+        },
+        {
+          "nodeId": "J-05",
+          "stage": "STAGE 04 — EVALUATION BOUNDARY",
+          "topic": "Psychological evidence boundary",
+          "response": "“A clinical assessment can inform a lawful process. It does not tell us who struck Voss, and demeanor is not a substitute for evidence.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "review-objective", "label": "Focus on objective chain", "reply": "Carter agrees: keep physical, digital, and motive proof separate from clinical evaluation." }
+          ],
+          "evidenceResponses": {
+            "TES-004": "Carter warns that elevating TES-004 into the primary explanation will pause criminal proceedings rather than solve the homicide."
+          }
+        }
+      ]
+    },
+    "evelyn": {
+      "opening": "Dr. Evelyn Shaw confines her opinion to the scope and materials of a forensic psychological evaluation. She does not determine whether Noah is truthful or guilty.",
+      "topics": [
+        {
+          "nodeId": "E-01",
+          "stage": "STAGE 01 — CLINICAL SCOPE",
+          "topic": "The scope of the assessment",
+          "response": "“An assessment answers a defined clinical or legal question under its governing process. It does not reconstruct a crime scene.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "ask-assess", "label": "Ask what she can assess", "reply": "She can evaluate clinical presentation and procedural fitness—never who struck Dr. Voss." }
+          ],
+          "evidenceResponses": {
+            "TES-004": "Evelyn confirms TES-004 provides limited clinical context only and cannot serve as proof of guilt."
+          }
+        },
+        {
+          "nodeId": "E-02",
+          "stage": "STAGE 02 — PRIOR RECORDS",
+          "topic": "Earlier assessment records",
+          "response": "“I saw inconsistencies in the earlier material. At the time, I did not have enough information to determine why they were there.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "avoid-deception-leap", "label": "Keep discrepancy separate from guilt", "reply": "Evelyn agrees: prior discrepancies do not automatically diagnose deception or prove criminal intent." }
+          ],
+          "evidenceResponses": {
+            "TES-004": "The prior material flags inconsistencies that warrant careful review, not a shortcut to a verdict."
+          }
+        },
+        {
+          "nodeId": "E-03",
+          "stage": "STAGE 03 — DEMEANOR & TRUTH",
+          "topic": "Limits of behavioral interpretation",
+          "response": "“Fear, silence, or a steady voice cannot establish truth. Compare a specific statement with a reliable record.”",
+          "requiresEvidence": [],
+          "requiresTopics": [],
+          "choices": [],
+          "evidenceResponses": {
+            "FOR-001": "A forensic time-of-death range and a psychological evaluation answer completely different questions."
+          }
+        },
+        {
+          "nodeId": "E-04",
+          "stage": "STAGE 04 — LAWFUL PROCESS",
+          "topic": "Lawful evaluation route",
+          "response": "“If an evaluation is requested, the proper authority and procedure must be documented. The request itself is not a finding, and it does not mean automatic hospitalization.”",
+          "requiresEvidence": ["TES-004"],
+          "requiresTopics": [],
+          "choices": [
+            { "id": "note-lawful-route", "label": "Note procedural consequence", "reply": "If made the primary explanation before the objective crime chain is complete, proceedings will pause under The Silent Ward route." }
+          ],
+          "evidenceResponses": {
+            "TES-004": "Evelyn reiterates that requesting an evaluation pauses the case through lawful procedure; it never determines guilt."
+          }
+        }
+      ]
+    }
+  }
+}

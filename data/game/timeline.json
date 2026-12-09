@@ -1,0 +1,1352 @@
+{
+  "status": "SOURCE-DERIVED DESIGN CHRONOLOGY — UNDERLYING RECORDS NOT PROVIDED",
+  "source": "Witness.docx PHASE 02 chronology reconciled with PHASE 05 timeline validation",
+  "timeZone": "Blackwood City EDT (UTC−4) per design; independent authentication pending",
+  "dig004TimeFields": {
+    "originalTerminalTime": null,
+    "serverEventTime": null,
+    "timeZone": null,
+    "authenticationStatus": "UNVERIFIED",
+    "designReferenceTime": "22:06",
+    "note": "22:06 is the design reference only. Original terminal time, server event time, conversion, and time zone remain separate and unverified."
+  },
+  "events": [
+    {
+      "id": "TL-01",
+      "date": "2025-10-16 / 2025-10-17",
+      "designTime": "22:02–07:32",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Blackwood City",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "The design timeline begins on the evening before the death; individual movements during this interval are not established.",
+      "whatOtherCharactersKnow": "无人知道之后会发生凶杀。",
+      "timeSource": "无直接证据；各人物此段需标为未核实时间，不伪造精确行踪。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED",
+      "validationNote": "没有记录不是不在场证明；不影响案情。",
+      "relatedEvidence": [],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "没有记录不是不在场证明；不影响案情。",
+      "narrativeImportance": "建立案发前 24 小时起点，并明确“没有记录”不等于“有不在场证明”。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": true,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-02",
+      "date": "2025-10-17",
+      "designTime": "07:32",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex",
+      "characters": [
+        "voss"
+      ],
+      "summary": "Voss 到达研究中心。",
+      "whatOtherCharactersKnow": "工作人员知道他当天在校。",
+      "timeSource": "EV-04 门禁记录；办公室日程。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "可由门禁记录确认。",
+      "relatedEvidence": [
+        "DIG-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "可由门禁记录确认。",
+      "narrativeImportance": "确认死者在案发日正常到岗。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-03",
+      "date": "2025-10-17",
+      "designTime": "07:49",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "voss"
+      ],
+      "summary": "Voss 检查 ECHO 数据审计摘要及次日校方听证材料。",
+      "whatOtherCharactersKnow": "Noah 知道 Voss 当日要求他说明数据问题；其他人不知报告的具体内容。",
+      "timeSource": "EV-01 会议邮件与报告草稿；EV-02 系统操作日志。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "由邮件、草稿或工作系统记录支持。",
+      "relatedEvidence": [
+        "DOC-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "由邮件、草稿或工作系统记录支持。",
+      "narrativeImportance": "建立 Voss 正准备处理数据问题，但其对外说法并不完整。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-04",
+      "date": "2025-10-17",
+      "designTime": "08:06",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex",
+      "characters": [
+        "noah"
+      ],
+      "summary": "Noah 刷卡进入实验楼，开始工作。",
+      "whatOtherCharactersKnow": "Voss、Claire 知道他当天在岗。",
+      "timeSource": "EV-04 门禁记录。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "门禁记录支持。",
+      "relatedEvidence": [
+        "DIG-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "门禁记录支持。",
+      "narrativeImportance": "确认 Noah 有正常权限和现场熟悉度。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-05",
+      "date": "2025-10-17",
+      "designTime": "08:19–12:26",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "ECHO 实验室",
+      "characters": [
+        "noah",
+        "claire"
+      ],
+      "summary": "Noah 使用本地终端处理数据；Claire 复核结果时发现样本编号和结果摘要不一致，保存一份对照材料。",
+      "whatOtherCharactersKnow": "Claire 知道数据存在异常；Noah 知道 Claire 在复核，但不知道她保存了哪些材料。",
+      "timeSource": "EV-02 本地账户记录；EV-03 Claire 的副本；EV-13 数据比对结果。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "数据版本和工作记录支持异常存在；Claire 发现的精确分钟不一定有独立记录。",
+      "relatedEvidence": [
+        "DOC-002"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "数据版本和工作记录支持异常存在；Claire 发现的精确分钟不一定有独立记录。",
+      "narrativeImportance": "建立数据问题和两人各自隐瞒的基础。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-06",
+      "date": "2025-10-17",
+      "designTime": "16:41",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "voss",
+        "claire"
+      ],
+      "summary": "Claire 当面质疑 Voss 对数据与署名的处理。Voss 要她停止调查，并暗示将把责任归给 Noah。",
+      "whatOtherCharactersKnow": "两人知道谈话内容；其他人物没有直接听见。",
+      "timeSource": "EV-01 日程与之后的邮件；Claire 的证词；办公室走廊录像仅能证明出入。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED",
+      "validationNote": "两人是唯一直接参与者；Voss 的草稿支持其推责意图，但不能证明谈话逐字内容。",
+      "relatedEvidence": [
+        "DOC-001"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "两人是唯一直接参与者；Voss 的草稿支持其推责意图，但不能证明谈话逐字内容。",
+      "narrativeImportance": "Claire 的动机真实，但争执不等于杀人。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-07",
+      "date": "2025-10-17",
+      "designTime": "17:18",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "university",
+        "voss"
+      ],
+      "summary": "Voss 将一份删减过的情况摘要发给校方，为次日听证作准备。",
+      "whatOtherCharactersKnow": "Noah 从下午谈话中知道 Voss 要公开处理问题，但不知道报告全部措辞；Claire 不知道最终版本。",
+      "timeSource": "EV-01 邮件、草稿版本和发送记录。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "邮件系统记录可核实。",
+      "relatedEvidence": [
+        "DOC-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "邮件系统记录可核实。",
+      "narrativeImportance": "证明 Voss 计划自保并推责，而非准备全面坦白。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-08a",
+      "date": "2025-10-17",
+      "designTime": "18:48",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Shared ECHO meeting-recording archive",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The design references an export from the notified project-recording archive. The source recording date and file are not supplied.",
+      "whatOtherCharactersKnow": "Other characters do not know about the export at the time.",
+      "timeSource": "Shared meeting archive export log",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，归属需认证",
+      "validationNote": "账户访问记录支持；账户活动不单独证明操作者身份。",
+      "relatedEvidence": [
+        "DIG-006",
+        "AUD-002"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "账户访问记录支持；账户活动不单独证明操作者身份。",
+      "narrativeImportance": "Establishes source-material access without treating an account as proof of the operator.",
+      "source": "Witness.docx PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "AUD-002",
+        "DIG-006"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-08b",
+      "date": "2025-10-17",
+      "designTime": "19:12",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Noah 的个人设备",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The design places the creation of Noah’s submitted edited clip at 19:12. That time and the edit history are unverified.",
+      "whatOtherCharactersKnow": "此时其他人物不知情。",
+      "timeSource": "EV-14 音频文件元数据、剪辑痕迹和声学比对；Noah 后来称其来自 Voss。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED，符合既定真相",
+      "validationNote": "个人设备文件时间可被修改，须与导出记录、设备原件及源素材对照。",
+      "relatedEvidence": [
+        "AUD-001"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "个人设备文件时间可被修改，须与导出记录、设备原件及源素材对照。",
+      "narrativeImportance": "为 Act IV 的“调查方向被引导”埋下来源线索。此文件在案发前制作，避免让 Noah 在受控现场后还有不可能的编辑时间。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "AUD-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-09",
+      "date": "2025-10-17",
+      "designTime": "20:42",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "University Records Annex",
+      "characters": [
+        "claire"
+      ],
+      "summary": "Claire 刷卡进入校方档案区域，取回她早先复制并存放的研究材料。",
+      "whatOtherCharactersKnow": "校方门禁系统记录到她的卡；她没有告诉 Carter 自己回来过。",
+      "timeSource": "EV-03 档案区门禁与材料副本。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "门禁记录支持。",
+      "relatedEvidence": [
+        "DIG-001",
+        "DIG-002",
+        "DOC-002"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "门禁记录支持。",
+      "narrativeImportance": "她隐瞒的是违规取证和自保，不是杀人。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001",
+        "DIG-002",
+        "DOC-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-10",
+      "date": "2025-10-17",
+      "designTime": "21:04–21:36",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Records Annex 至东门",
+      "characters": [
+        "claire"
+      ],
+      "summary": "Claire 离开档案区并从东门离校。她没有进入 North Annex。",
+      "whatOtherCharactersKnow": "她知道自己离开；Noah、Voss 不一定知道她何时离开。",
+      "timeSource": "EV-03 档案区门禁、东门画面；相关时间由同步门禁系统确认。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，部分行程未证实",
+      "validationNote": "档案区和离校记录支持；离校后的路线和通勤细节不是逐分钟证明。",
+      "relatedEvidence": [
+        "DIG-001",
+        "DIG-002",
+        "DOC-002"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "档案区和离校记录支持；离校后的路线和通勤细节不是逐分钟证明。",
+      "narrativeImportance": "限定 Claire 的行动窗口，但单凭门禁仍不构成绝对不在场证明。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001",
+        "DIG-002",
+        "DOC-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-11",
+      "date": "2025-10-17",
+      "designTime": "21:05",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室至 Noah 手机",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "Voss 发讯息要求 Noah 当晚带数据对照材料来谈。",
+      "whatOtherCharactersKnow": "两人知道会面安排。",
+      "timeSource": "EV-01 短信和设备时间戳。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "短信或邀请记录支持。",
+      "relatedEvidence": [
+        "DOC-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "短信或邀请记录支持。",
+      "narrativeImportance": "解释 Noah 为什么合法进入，以及两人为何独处。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-12",
+      "date": "2025-10-17",
+      "designTime": "21:41",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex 北侧服务入口",
+      "characters": [
+        "noah"
+      ],
+      "summary": "Noah 使用个人门禁卡进入。",
+      "whatOtherCharactersKnow": "门禁系统知道卡片被使用；不等于系统单独证明持卡人身份。",
+      "timeSource": "EV-04 同步门禁日志；EV-05 走廊摄像。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "门禁记录支持。",
+      "relatedEvidence": [
+        "DIG-001",
+        "DIG-002"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "门禁记录支持。",
+      "narrativeImportance": "确立 Noah 在案发窗口内有现场机会。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001",
+        "DIG-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-13",
+      "date": "2025-10-17",
+      "designTime": "21:49",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "两人开始谈 ECHO 数据和次日听证。Voss 要 Noah 说明数据改动。",
+      "whatOtherCharactersKnow": "只有两人知道谈话细节。",
+      "timeSource": "Noah 供词；Voss 办公室文件；场景门未见破坏。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED",
+      "validationNote": "会面安排和走廊记录能支持接触，不能记录谈话内容。",
+      "relatedEvidence": [
+        "DOC-001",
+        "TES-001"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "会面安排和走廊记录能支持接触，不能记录谈话内容。",
+      "narrativeImportance": "让 Noah 的到场具有正常工作理由。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-001",
+        "TES-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-14",
+      "date": "2025-10-17",
+      "designTime": "21:56",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "The design places a final discussion of the ECHO report and the hidden ledger in Voss’s office.",
+      "whatOtherCharactersKnow": "两人知道 Voss 准备推责；没有第三方直接听见。",
+      "timeSource": "EV-11 Voss 手写原始记录；Noah 的访谈陈述只能部分确认。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED",
+      "validationNote": "是案件真相中的私人谈话；玩家应从草稿、Claire 的较早陈述和 Noah 的行为推断，而不能把 Noah 的单方说法当作独立证据。",
+      "relatedEvidence": [
+        "DOC-001",
+        "HID-002"
+      ],
+      "relatedStatements": [
+        "ST-N01",
+        "ST-C02"
+      ],
+      "disputed": true,
+      "disputeDetails": "是案件真相中的私人谈话；玩家应从草稿、Claire 的较早陈述和 Noah 的行为推断，而不能把 Noah 的单方说法当作独立证据。",
+      "narrativeImportance": "这是杀人动机触发点；Noah 的受压经历真实，但不能为杀人开脱。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-001",
+        "HID-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-15",
+      "date": "2025-10-17",
+      "designTime": "22:02",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "The approved story design places the fatal injury in Voss’s office at 22:02; the forensic report does not establish a minute-specific time in the supplied materials.",
+      "whatOtherCharactersKnow": "只有 Noah 知道实际打击过程。",
+      "timeSource": "EV-06 现场照片；EV-07 尸检；EV-08 镇纸痕迹。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED，符合尸检",
+      "validationNote": "没有目击者或直接录像；法医只给出较宽死亡范围。它由机会、行动记录、凶器迹象和事后谎言累积推断。",
+      "relatedEvidence": [
+        "PHY-001",
+        "PHY-002",
+        "FOR-001",
+        "FOR-002"
+      ],
+      "relatedStatements": [
+        "ST-N01"
+      ],
+      "disputed": true,
+      "disputeDetails": "没有目击者或直接录像；法医只给出较宽死亡范围。它由机会、行动记录、凶器迹象和事后谎言累积推断。",
+      "narrativeImportance": "凶杀发生。法医只能给出较宽的死亡估计范围，22:02 是设计者的真实时间。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "FOR-001",
+        "PHY-001",
+        "FOR-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-16",
+      "date": "2025-10-17",
+      "designTime": "22:04",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "The design describes Noah’s contact with the injured Voss and the transfer of blood to his clothing; the physical record is absent.",
+      "whatOtherCharactersKnow": "Noah 知道自己触碰了尸体；后来他把这解释为发现尸体后的急救动作。",
+      "timeSource": "EV-10 袖口血迹呈接触转移特征；现场照片。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "UNVERIFIED",
+      "validationNote": "袖口血迹只能证明接触；Noah 在 22:16 也接触过尸体，衣物无法区分两次接触。",
+      "relatedEvidence": [
+        "PHY-002"
+      ],
+      "relatedStatements": [
+        "ST-N01"
+      ],
+      "disputed": true,
+      "disputeDetails": "袖口血迹只能证明接触；Noah 在 22:16 也接触过尸体，衣物无法区分两次接触。",
+      "narrativeImportance": "血迹解释有真假两面：接触确实发生，但时间说法被 Noah 隐瞒。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "PHY-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-17",
+      "date": "2025-10-17",
+      "designTime": "22:06",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "ECHO 实验室本地终端",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The design references a drive-ejection event at 22:06. Original terminal and server times remain separate and unverified.",
+      "whatOtherCharactersKnow": "其他人物此时不知道。",
+      "timeSource": "EV-02 登录审计；EV-09 数据盘弹出日志。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，但时间源需锁定",
+      "validationNote": "系统日志和个人硬件凭证支持事件；尚需明确 22:06 来自同步服务器时间，还是终端本地时钟。",
+      "relatedEvidence": [
+        "DIG-004"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "系统日志和个人硬件凭证支持事件；尚需明确 22:06 来自同步服务器时间，还是终端本地时钟。",
+      "narrativeImportance": "直接击穿 Noah 声称在此前已离开的说法，但日志本身仍需和其他证据互证。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-004"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-18",
+      "date": "2025-10-17",
+      "designTime": "22:09",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "ECHO 实验室",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The approved story design places concealment of the master drive at 22:09; the location is later described as a discarded recording-device housing.",
+      "whatOtherCharactersKnow": "其他人物不知道。",
+      "timeSource": "EV-12 数据盘后来在此处找到；搜索记录与证物封存单。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，放置者由证据推断",
+      "validationNote": "次日找到盘可证实位置；盘在共享区域，不单独证明 Noah 放入。",
+      "relatedEvidence": [
+        "HID-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "次日找到盘可证实位置；盘在共享区域，不单独证明 Noah 放入。",
+      "narrativeImportance": "解释数据为何“失踪”但仍留在大学。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "HID-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-19",
+      "date": "2025-10-17",
+      "designTime": "22:11",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex 北侧服务门",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The design places Noah’s departure from the North Annex at 22:11.",
+      "whatOtherCharactersKnow": "现场其他人不知道他此刻离开。",
+      "timeSource": "EV-04 门禁记录；EV-05 原始摄像画面。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "门禁记录与校准后画面吻合。",
+      "relatedEvidence": [
+        "DIG-001",
+        "DIG-002"
+      ],
+      "relatedStatements": [
+        "ST-N01",
+        "ST-J02"
+      ],
+      "disputed": false,
+      "disputeDetails": "门禁记录与校准后画面吻合。",
+      "narrativeImportance": "早期画面看似支持 Noah 提供的较早离开时间。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001",
+        "DIG-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-20",
+      "date": "2025-10-17",
+      "designTime": "22:14",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex 北侧服务门",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The design places Noah’s return to the North Annex at 22:14.",
+      "whatOtherCharactersKnow": "校安呼叫中心尚不知道案件。",
+      "timeSource": "EV-04 门禁记录；EV-05 摄像；EV-06 校安电话事件可用于对时。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "门禁记录与校准后画面吻合；与离楼只相隔三分钟。",
+      "relatedEvidence": [
+        "DIG-001",
+        "DIG-002"
+      ],
+      "relatedStatements": [
+        "ST-N01",
+        "ST-J02"
+      ],
+      "disputed": false,
+      "disputeDetails": "门禁记录与校准后画面吻合；与离楼只相隔三分钟。",
+      "narrativeImportance": "重新校时后，离开时间变成 22:11，晚于数据盘弹出记录。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001",
+        "DIG-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-21",
+      "date": "2025-10-17",
+      "designTime": "22:16",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "ECHO 实验室与 Voss 办公室",
+      "characters": [
+        "noah",
+        "voss"
+      ],
+      "summary": "The design places Noah’s return to the lab and staged discovery at 22:16; the sequence is not established by a direct recording or eyewitness.",
+      "whatOtherCharactersKnow": "Noah 知道完整经过；其他人只会听到他的发现叙述。",
+      "timeSource": "EV-10 血迹；EV-04/05 行动记录；Noah 口供。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，发现顺序不能全靠口供证明",
+      "validationNote": "报警和返楼记录吻合；画面不拍摄办公室内部。",
+      "relatedEvidence": [
+        "PHY-002",
+        "DIG-001",
+        "DIG-002"
+      ],
+      "relatedStatements": [
+        "ST-N01"
+      ],
+      "disputed": false,
+      "disputeDetails": "报警和返楼记录吻合；画面不拍摄办公室内部。",
+      "narrativeImportance": "让一段真实经历成为掩护：他确实返回并看到尸体。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "TES-001",
+        "DIG-001",
+        "DIG-002",
+        "PHY-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-22",
+      "date": "2025-10-17",
+      "designTime": "22:18",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex 呼叫柱",
+      "characters": [
+        "noah"
+      ],
+      "summary": "The design places a call for assistance at 22:18; the call-point source record is not supplied.",
+      "whatOtherCharactersKnow": "校安调度知道有人报警，不知凶手身份。",
+      "timeSource": "EV-06 呼叫柱同步时间和调度录音；EV-05 对时锚点。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "呼叫系统事件记录支持。",
+      "relatedEvidence": [
+        "DIG-003"
+      ],
+      "relatedStatements": [
+        "ST-N01"
+      ],
+      "disputed": false,
+      "disputeDetails": "呼叫系统事件记录支持。",
+      "narrativeImportance": "校准监控时钟的关键事件之一。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-23",
+      "date": "2025-10-17",
+      "designTime": "22:27",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "North Annex",
+      "characters": [
+        "security",
+        "noah"
+      ],
+      "summary": "校园安保到场，将 Noah 留在现场并保护办公室。",
+      "whatOtherCharactersKnow": "安保知道 Noah 是报警者和现场唯一人员；尚未掌握完整数据问题。",
+      "timeSource": "EV-06 到场记录、值班无线电日志。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "调度记录支持。",
+      "relatedEvidence": [
+        "DIG-003"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "调度记录支持。",
+      "narrativeImportance": "让警方发现时 Noah 已在现场，但不直接证明他是凶手。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-24",
+      "date": "2025-10-17",
+      "designTime": "22:42",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "noah",
+        "voss",
+        "officer",
+        "carter"
+      ],
+      "summary": "Carter 抵达，确认 Voss 已死亡，隔离现场并把 Noah 作为重点调查对象控制。",
+      "whatOtherCharactersKnow": "Carter 知道争执、血迹和现场发现经过；尚未知道数据盘的详细审计结果。",
+      "timeSource": "EV-06 初始照片、现场图、警方随身记录仪。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "警方调度与现场记录支持。",
+      "relatedEvidence": [
+        "PHY-003",
+        "DOC-003",
+        "TES-003"
+      ],
+      "relatedStatements": [
+        "ST-J01",
+        "ST-J02"
+      ],
+      "disputed": false,
+      "disputeDetails": "警方调度与现场记录支持。",
+      "narrativeImportance": "开始刑事调查与证据保全。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": true,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "PHY-003",
+        "DOC-003",
+        "TES-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-25",
+      "date": "2025-10-17",
+      "designTime": "22:54",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss 办公室",
+      "characters": [
+        "police",
+        "voss"
+      ],
+      "summary": "警方拍摄现场、固定镇纸和文件位置，保全 Noah 衣物。镇纸仍在桌上原位；没有物品凭空移动。",
+      "whatOtherCharactersKnow": "Carter 知道表面现场关系；尚不能确认镇纸是凶器。",
+      "timeSource": "EV-06 场景照片；EV-08 镇纸；EV-10 衣物封存记录。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，取决于保管记录",
+      "validationNote": "必须有原始照片、人员和封存记录。",
+      "relatedEvidence": [
+        "PHY-001",
+        "PHY-002",
+        "PHY-003",
+        "DIG-007",
+        "DOC-003",
+        "FOR-001",
+        "FOR-002"
+      ],
+      "relatedStatements": [
+        "ST-J01"
+      ],
+      "disputed": false,
+      "disputeDetails": "必须有原始照片、人员和封存记录。",
+      "narrativeImportance": "保留可复核的现场状态。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": true,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "PHY-001",
+        "PHY-002",
+        "PHY-003",
+        "DIG-007",
+        "DOC-003",
+        "FOR-001",
+        "FOR-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-26",
+      "date": "2025-10-17",
+      "designTime": "23:08",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "警局初步访谈室",
+      "characters": [
+        "noah",
+        "carter"
+      ],
+      "summary": "Noah 承认争执、离开与返回，但把离开时间说得较早；他提交“Claire 威胁 Voss”的录音，称其是 Voss 留下的材料。",
+      "whatOtherCharactersKnow": "Carter 知道 Noah 有重要遗漏；不应仅据情绪判断其可信度。",
+      "timeSource": "EV-15 访谈录音；EV-14 音频原始文件来源。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，口供内容部分不实",
+      "validationNote": "访谈确实发生；他的离楼时间和数据盘说法与真相冲突。",
+      "relatedEvidence": [
+        "AUD-001",
+        "TES-001"
+      ],
+      "relatedStatements": [
+        "ST-N01"
+      ],
+      "disputed": false,
+      "disputeDetails": "访谈确实发生；他的离楼时间和数据盘说法与真相冲突。",
+      "narrativeImportance": "他同时给出真信息、错误时间和误导材料。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": true,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "TES-001",
+        "AUD-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-27",
+      "date": "2025-10-17",
+      "designTime": "23:36",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Blackwood Police Department",
+      "characters": [
+        "noah",
+        "carter"
+      ],
+      "summary": "Carter 依据现场情况、已确认的冲突、血迹和矛盾陈述，将 Noah 正式逮捕为主要嫌疑人。",
+      "whatOtherCharactersKnow": "Carter 和 Noah 知道逮捕状态；Claire 和 Evelyn 尚未完成正式访谈。",
+      "timeSource": "EV-15 逮捕记录、权利告知和保管记录。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，程序细节需补记",
+      "validationNote": "时间可行；须记录当时是否属于羁押讯问，以及权利告知情况。",
+      "relatedEvidence": [
+        "DOC-003",
+        "TES-001"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "时间可行；须记录当时是否属于羁押讯问，以及权利告知情况。",
+      "narrativeImportance": "游戏开始时 Noah 已被警方控制。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-003",
+        "TES-001"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-28",
+      "date": "2025-10-17",
+      "designTime": "23:58",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "警局证物室",
+      "characters": [
+        "police"
+      ],
+      "summary": "现场证物完成编号、封存和交接；原始摄像资料及调度记录被提出保全请求。",
+      "whatOtherCharactersKnow": "调查组知道数字证据可能存在时钟差异，尚未完成校准。",
+      "timeSource": "EV-17 证物交接链；保全申请。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，条件性",
+      "validationNote": "以连续交接记录完整为前提。",
+      "relatedEvidence": [
+        "DOC-003"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "以连续交接记录完整为前提。",
+      "narrativeImportance": "保障后续证据来源可追溯。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-29",
+      "date": "2025-10-18",
+      "designTime": "00:32",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "警局",
+      "characters": [
+        "carter"
+      ],
+      "summary": "Carter 请求保全 ECHO 终端、门禁、摄像和电话系统数据；暂不对共享设备内容作无授权搜索。",
+      "whatOtherCharactersKnow": "检方知道需要先保护数据，再取得相应授权。",
+      "timeSource": "EV-17 保全记录。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "与次日搜查前保全数字证据相符。",
+      "relatedEvidence": [
+        "DOC-003"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "与次日搜查前保全数字证据相符。",
+      "narrativeImportance": "让后续数字证据有合理来源。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-30",
+      "date": "2025-10-18",
+      "designTime": "01:10",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "警局电话",
+      "characters": [
+        "carter",
+        "evelyn"
+      ],
+      "summary": "Carter 联系 Evelyn，确认她曾参与 Noah 的旧评估，并请她提交相关材料。Evelyn 说明这不是精神疾病诊断。",
+      "whatOtherCharactersKnow": "Carter 获知专业评估范围；Evelyn 知道案件已经发生。",
+      "timeSource": "EV-16 访谈安排和评估档案索引。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "通话记录可确认联系时间；通话内容需记录。",
+      "relatedEvidence": [
+        "TES-004"
+      ],
+      "relatedStatements": [
+        "ST-E01"
+      ],
+      "disputed": false,
+      "disputeDetails": "通话记录可确认联系时间；通话内容需记录。",
+      "narrativeImportance": "心理材料进入调查，但被明确限制用途。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "TES-004"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-31",
+      "date": "2025-10-18",
+      "designTime": "06:44–08:12",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "检方与大学",
+      "characters": [
+        "prosecutor",
+        "carter"
+      ],
+      "summary": "The design records a later search process; the warrant scope and signed search records are not supplied.",
+      "whatOtherCharactersKnow": "校方知道调查范围；Noah 不知道数据盘的具体藏匿位置已进入搜索范围。",
+      "timeSource": "EV-17 授权文本、执行记录。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，范围需明确",
+      "validationNote": "授权范围应覆盖数据盘所在地和 Voss 办公室抽屉。",
+      "relatedEvidence": [
+        "DOC-003"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "授权范围应覆盖数据盘所在地和 Voss 办公室抽屉。",
+      "narrativeImportance": "解释警方如何合法搜寻共享区域中的隐藏数据盘。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-32",
+      "date": "2025-10-18",
+      "designTime": "08:52",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "ECHO 实验室",
+      "characters": [
+        "police"
+      ],
+      "summary": "The design says the master drive was recovered at 08:52 from a discarded recording-device housing; search and custody records are absent.",
+      "whatOtherCharactersKnow": "Carter、检方和校方代表知道找到数据盘；Noah 之后才得知。",
+      "timeSource": "EV-12 数据盘及搜查记录；后续数字取证镜像。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "搜查记录、机箱原位照片和证物封存单支持。",
+      "relatedEvidence": [
+        "DIG-005",
+        "DOC-003",
+        "HID-001"
+      ],
+      "relatedStatements": [],
+      "disputed": false,
+      "disputeDetails": "搜查记录、机箱原位照片和证物封存单支持。",
+      "narrativeImportance": "直接证明数据盘被藏在 Noah 可接触的实验室区域；不是单独的杀人证明。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "HID-001",
+        "DIG-005",
+        "DOC-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-33",
+      "date": "2025-10-18",
+      "designTime": "10:20",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "警局",
+      "characters": [
+        "carter",
+        "claire"
+      ],
+      "summary": "Claire 承认曾回档案区取材料，并承认起初对行踪作了虚假陈述；她否认进入 Voss 办公室。",
+      "whatOtherCharactersKnow": "Carter 知道她违规复制数据，但也取得其副本来源信息。",
+      "timeSource": "EV-03 门禁、EV-13 文件副本、EV-15 访谈。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT；她此前行踪陈述 INCONSISTENT",
+      "validationNote": "访谈本身可证；她说已回家与门禁记录冲突。",
+      "relatedEvidence": [
+        "DOC-002",
+        "TES-002"
+      ],
+      "relatedStatements": [
+        "ST-C01",
+        "ST-C02"
+      ],
+      "disputed": false,
+      "disputeDetails": "访谈本身可证；她说已回家与门禁记录冲突。",
+      "narrativeImportance": "解释 Claire 的谎言，而不是把她自动洗白。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DOC-002",
+        "TES-002"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-34",
+      "date": "2025-10-18",
+      "designTime": "11:46",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "司法心理评估办公室",
+      "characters": [
+        "carter",
+        "evelyn"
+      ],
+      "summary": "Evelyn 提交旧评估记录，解释材料的日期和访谈背景差异，不对 Noah 的犯罪行为作结论。",
+      "whatOtherCharactersKnow": "Carter 知道资料异常与其成因；玩家可看到它不能证明有罪或无罪。",
+      "timeSource": "EV-16 评估文件、归档差异说明。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，获取权限需记录",
+      "validationNote": "档案差异确实存在；资料披露需有适当授权和范围。",
+      "relatedEvidence": [
+        "TES-004"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "档案差异确实存在；资料披露需有适当授权和范围。",
+      "narrativeImportance": "防止心理材料被错误解释成“犯罪证明”。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "TES-004"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ANY"
+    },
+    {
+      "id": "TL-35",
+      "date": "2025-10-18",
+      "designTime": "14:20",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "警局数字证据室",
+      "characters": [
+        "investigator"
+      ],
+      "summary": "调查员把校安呼叫柱记录与摄像画面交叉核对，发现该摄像系统慢 18 分钟；再用门禁服务器和警方调度作第二次校验。",
+      "whatOtherCharactersKnow": "调查组知道实际画面时间；人物口供尚未全部据此重问。",
+      "timeSource": "EV-04、EV-05、EV-06；时钟校准报告。",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT，前提是双锚点保存",
+      "validationNote": "呼叫柱和警方到场记录可分别校验；校时不得覆盖原片，也不会改变三分钟离楼间隔。",
+      "relatedEvidence": [
+        "DIG-001",
+        "DIG-002",
+        "DIG-003",
+        "DOC-003",
+        "FOR-003",
+        "TES-003"
+      ],
+      "relatedStatements": [
+        "ST-J02"
+      ],
+      "disputed": false,
+      "disputeDetails": "呼叫柱和警方到场记录可分别校验；校时不得覆盖原片，也不会改变三分钟离楼间隔。",
+      "narrativeImportance": "旧画面从“支持 Noah”转成“需要重算”的证据。",
+      "source": "Witness.docx PHASE 02 chronology and PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "DIG-001",
+        "DIG-002",
+        "DIG-003",
+        "FOR-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-36",
+      "date": "2025-10-18",
+      "designTime": "11:05",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss office scene archive",
+      "characters": "investigator",
+      "summary": "The design places a review of the original scene-image set at 11:05; the image files are not supplied.",
+      "whatOtherCharactersKnow": "The source file gives no additional independently established observation.",
+      "timeSource": "10/18 11:05 复核现场照片",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "照片可显示抽屉摩擦痕。",
+      "relatedEvidence": [
+        "PHY-003",
+        "DIG-007"
+      ],
+      "relatedStatements": [],
+      "disputed": true,
+      "disputeDetails": "照片可显示抽屉摩擦痕。",
+      "narrativeImportance": "照片可显示抽屉摩擦痕。",
+      "source": "Witness.docx PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "PHY-003",
+        "DIG-007"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    },
+    {
+      "id": "TL-37",
+      "date": "2025-10-18",
+      "designTime": "14:40",
+      "timezone": "EDT (UTC−4) is the approved design basis; raw source time-zone settings are not supplied.",
+      "location": "Voss office authorized re-search",
+      "characters": [
+        "claire",
+        "carter",
+        "investigator"
+      ],
+      "summary": "The design places recovery of Voss’s hidden ledger at 14:40; original pages and search records are absent.",
+      "whatOtherCharactersKnow": "The source file gives no additional independently established observation.",
+      "timeSource": "10/18 14:40 找到隐藏手写对账本",
+      "timePrecision": "Design chronology only; source precision and clock basis remain unverified.",
+      "authenticationStatus": "UNVERIFIED — ORIGINAL SOURCE RECORDS NOT PROVIDED",
+      "recordStatus": "CONSISTENT",
+      "validationNote": "Claire 提供方向，照片提供抽屉痕迹，授权范围包含办公室搜查。",
+      "relatedEvidence": [
+        "DOC-002",
+        "DOC-003",
+        "HID-002"
+      ],
+      "relatedStatements": [
+        "ST-C02"
+      ],
+      "disputed": true,
+      "disputeDetails": "Claire 提供方向，照片提供抽屉痕迹，授权范围包含办公室搜查。",
+      "narrativeImportance": "Claire 提供方向，照片提供抽屉痕迹，授权范围包含办公室搜查。",
+      "source": "Witness.docx PHASE 05 validation",
+      "initiallyVisible": false,
+      "narrativeStatus": "SOURCE-DERIVED DESIGN EVENT; NOT AN AUTHENTICATED FINDING",
+      "unlockEvidence": [
+        "HID-002",
+        "DOC-003"
+      ],
+      "evidenceLinkStatus": "DESIGN CROSS-REFERENCE; linked source records are unauthenticated.",
+      "unlockMode": "ALL"
+    }
+  ],
+  "version": "1.0-phase-08-source-derived",
+  "sourceStatus": "DESIGN CHRONOLOGY ONLY — UNDERLYING RECORDS NOT SUPPLIED"
+}
